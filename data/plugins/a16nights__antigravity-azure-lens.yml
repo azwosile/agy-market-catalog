@@ -1,0 +1,6 @@
+url: https://github.com/A16Nights/antigravity-azure-lens
+pluginRoot: .
+category: mcp-integrations
+description:
+  zh: "苍蓝星瞳（Beta）：零依赖多账号 Gemini 网页副脑与原生侧栏插件，独立浏览器 Profile 物理隔离，支持 Antigravity MCP 静默上传本机文件审阅与 Deep Research 深度联网调研。"
+  en: "Azure Lens (Beta): zero-dependency multi-account Gemini web co-pilot and native sidebar plugin with isolated browser profiles, silent MCP local file review, and Deep Research dispatch."

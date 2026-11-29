@@ -1,0 +1,6 @@
+url: https://github.com/A16Nights/antigravity-azure-drop
+pluginRoot: .
+category: productivity
+description:
+  zh: "苍蓝流笺：零 app.asar 侵入的 Antigravity 输入体验增强插件，经本机 CDP 支持拖拽/粘贴文件直插原生青色标签、内存截图无损 PNG 落盘、高清灯箱预览与顶栏面包屑右键菜单。"
+  en: "Azure Drop: zero-patch Antigravity input enhancer via local CDP, offering drag/paste native file chips, lossless PNG screenshot capture with lightbox preview, and breadcrumb context menus."
