@@ -1,0 +1,6 @@
+url: https://github.com/A16Nights/antigravity-astral-quest
+pluginRoot: .
+category: automation
+description:
+  zh: "星辉委托板（Beta）：零依赖 Windows 多游戏日常调度、巡航流程工坊与二游活动甘特日历管家，支持 5 大脚本引擎可视化配置、自适应卡死守护、OCR 自动跳过及个人/多 QQ 群长图日报。"
+  en: "AstralQuest (Beta): zero-dependency Windows multi-game daily scheduler, visual workflow studio, and gacha Gantt calendar with 5-engine config editors, stall guards, WinRT OCR auto-skip, and PNG daily reports."
