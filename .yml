@@ -1,0 +1,6 @@
+url: https://github.com/xmy1453/GeminiGirl
+pluginRoot: .
+category: productivity
+description:
+  zh: 基于 Antigravity 本地客户端的拟人聊天陪伴插件，支持多平台接入、模型与思考等级动态切换、双轨记忆、Skill 人设工坊与 B 站直播陪伴。
+  en: Anthropomorphic companion plugin for Antigravity with multi-platform chat adapters, model/thinking control, dual-track memory, Skill workshop, and Bilibili live support.
