@@ -1,0 +1,6 @@
+url: https://github.com/Yukia-8307/agy-fish-voice
+pluginRoot: .
+category: creative-media
+description:
+  zh: 零依赖 Fish Audio 聊天语音自动朗读插件（支持 s3.1-pro-free），内置可视化侧栏面板、桌面悬浮小喇叭、全局快捷键、历史音频 100 条导出、Alt+R 划词朗读与自动情绪标签。
+  en: Zero-dependency Fish Audio TTS auto-reader for Antigravity chats (s3.1-pro-free) with a Sidebar studio panel, floating mini speaker pill, global hotkeys, 100-item history export, Alt+R selection reading, and auto emotion tags.
