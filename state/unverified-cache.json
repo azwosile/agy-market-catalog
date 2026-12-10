@@ -22659,6 +22659,85 @@
       "updatedAt": "2026-11-24T22:07:49Z"
     },
     {
+      "id": "kcfindstr__hagemi-pet-agy",
+      "canonicalName": "hagemi-pet-agy",
+      "scopedName": "kcfindstr--hagemi-pet-agy",
+      "forceScopedInstall": true,
+      "displayName": "Hagemi Pet",
+      "description": {
+        "zh": "Hagemi (哈基米), a chibi Gemini catgirl who lives in your Antigravity window. She reacts to your agents, subagents, quota, reset times and the hour, and comments in English or Chinese with a configurable token budget.",
+        "en": "A chibi Gemini catgirl who lives in your Antigravity window, watches your agents work, and has opinions about it."
+      },
+      "version": "0.2.5",
+      "gitTag": "v0.2.5",
+      "commitSha": "eb34d336fdbcb1a5e7f22b45df2cd5d2a953f475",
+      "repository": {
+        "url": "https://github.com/KCFindstr/hagemi-pet-agy",
+        "repositoryId": 1450955316,
+        "ownerId": 22252491,
+        "stars": 72,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-10T11:42:27Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/KCFindstr/hagemi-pet-agy/archive/eb34d336fdbcb1a5e7f22b45df2cd5d2a953f475.tar.gz",
+        "sha256": "04126d09a245ee0eac4c6cff23f2468e463de1d9c2683cfd1129a3fa695e92d5",
+        "sizeBytes": 43084955,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/kcfindstr__hagemi-pet-agy.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "quota",
+          "reasoning",
+          "subagent",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": false,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-10T11:42:28Z"
+    },
+    {
       "id": "kdevultra__vaadin-flow-premium-ui",
       "canonicalName": "vaadin-flow-premium-ui",
       "scopedName": "kdevultra--vaadin-flow-premium-ui",
@@ -54413,6 +54492,12 @@
       "zhBytes": 0,
       "enBytes": 59095,
       "isBilingual": false
+    },
+    "kcfindstr__hagemi-pet-agy": {
+      "defaultBytes": 12698,
+      "zhBytes": 12151,
+      "enBytes": 12698,
+      "isBilingual": true
     },
     "kdevultra__vaadin-flow-premium-ui": {
       "defaultBytes": 10815,
