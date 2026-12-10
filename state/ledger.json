@@ -1047,6 +1047,19 @@
       ],
       "registeredAt": "2026-12-09T00:15:56.193Z",
       "nodeId": "R_kgDOWJ88QA"
+    },
+    "agy-inline-translate": {
+      "entrySlug": "helloworldgithub114__agy-inline-translate",
+      "canonicalName": "agy-inline-translate",
+      "repositoryId": 1489844185,
+      "ownerId": 132419494,
+      "repoFullName": "HelloWorldGitHub114/agy-inline-translate",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-10T06:27:53.918Z"
     }
   }
 }
