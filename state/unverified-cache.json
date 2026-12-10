@@ -49019,6 +49019,89 @@
       "updatedAt": "2026-12-01T04:01:46Z"
     },
     {
+      "id": "yukia-8307__agy-fish-voice",
+      "canonicalName": "agy-fish-voice",
+      "scopedName": "yukia-8307--agy-fish-voice",
+      "forceScopedInstall": true,
+      "displayName": "Fish Voice · 聊天语音朗读",
+      "description": {
+        "zh": "自动将 Antigravity 聊天回复通过 Fish Audio API（默认 s3.1-pro-free）转为语音并在本机后台播放，内置可视化侧栏面板、桌面悬浮小喇叭、全局快捷键、历史音频 100 条留存导出、Alt+R 划词朗读与自动 [情绪] 标签分析。",
+        "en": "自动将 Antigravity 聊天回复通过 Fish Audio API（默认 s3.1-pro-free）转为语音并在本机后台播放，内置可视化侧栏面板、桌面悬浮小喇叭、全局快捷键、历史音频 100 条留存导出、Alt+R 划词朗读与自动 [情绪] 标签分析。"
+      },
+      "version": "0.6.0",
+      "gitTag": "v0.6.0",
+      "commitSha": "7884e9fadfeae75e348203c6e9c747cb2a9b8e26",
+      "repository": {
+        "url": "https://github.com/Yukia-8307/agy-fish-voice",
+        "repositoryId": 1489998021,
+        "ownerId": 361151576,
+        "stars": 1,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-09T15:37:53Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Yukia-8307/agy-fish-voice/archive/7884e9fadfeae75e348203c6e9c747cb2a9b8e26.tar.gz",
+        "sha256": "08c1e17a40955f3519360ea22b03bef83eaef6370da6368229ae98008d7a8a9c",
+        "sizeBytes": 48176,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yukia-8307__agy-fish-voice.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media"
+        ],
+        "tags": [
+          "media",
+          "sidebar",
+          "mcp",
+          "hooks"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 199,
+        "mcpServers": [
+          "agy-fish-voice_agy-fish-voice"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "Stop"
+        ],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": false
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-09T15:37:54Z"
+    },
+    {
       "id": "yukki555__codex-orchestrator",
       "canonicalName": "codex-orchestrator",
       "scopedName": "yukki555--codex-orchestrator",
@@ -56878,6 +56961,12 @@
     "yuhaojie217__antigravity-community-kit--plugins-theme-canvas": {
       "defaultBytes": 18370,
       "zhBytes": 18370,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "yukia-8307__agy-fish-voice": {
+      "defaultBytes": 4869,
+      "zhBytes": 4869,
       "enBytes": 0,
       "isBilingual": false
     },
