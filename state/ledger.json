@@ -480,14 +480,34 @@
       "ownerId": 351514321,
       "repoFullName": "wain1911/agy-notify",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [
         "agy-notify_notify"
       ],
       "registeredAt": "2026-11-28T10:24:57.328Z",
-      "nodeId": "R_kgDOV-_fTQ"
+      "nodeId": "R_kgDOV-_fTQ",
+      "lastEscalation": {
+        "fromVersion": "1.0.3",
+        "toVersion": "1.0.4",
+        "severity": "CRITICAL",
+        "reasons": [
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [
+            "app-asar"
+          ],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-10T17:55:27.064Z"
+      }
     },
     "azure-drop": {
       "entrySlug": "a16nights__antigravity-azure-drop",
@@ -1059,7 +1079,8 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-10T06:27:53.918Z"
+      "registeredAt": "2026-12-10T06:27:53.918Z",
+      "nodeId": "R_kgDOWM032Q"
     }
   }
 }
