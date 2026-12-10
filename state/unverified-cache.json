@@ -24036,6 +24036,83 @@
       "updatedAt": "2026-11-13T04:22:27Z"
     },
     {
+      "id": "laserufo__antigravity_agy-vault",
+      "canonicalName": "agy-vault",
+      "scopedName": "laserufo--agy-vault",
+      "forceScopedInstall": true,
+      "displayName": "AGY Vault · 反重力离线插件维护台",
+      "description": {
+        "zh": "开发声明：本插件由 Google Antigravity 结合 Gemini 4 系列模型（Gemini 4 series models）协作设计与开发完成。 > 零外部依赖：纯 Node.js（ESM）+ 原生 Web 技术实现，无需 npm install 任何第三方依赖包。",
+        "en": "Offline plugin backup, same-name plugin hard-switcher, conflict doctor, memory profiler, offline conversation-to-project migrator, Gemini API Key / Account Quota BYOK switcher, and standalone maintenance console for Google Antigravity."
+      },
+      "version": "1.2.0",
+      "gitTag": "v1.2.0",
+      "commitSha": "5a44fdb3bac50eff90900141e041f6003f7ff7da",
+      "repository": {
+        "url": "https://github.com/LaserUFO/Antigravity_AGY-Vault",
+        "repositoryId": 1491418216,
+        "ownerId": 19631046,
+        "stars": 1,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-10T14:31:34Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/LaserUFO/Antigravity_AGY-Vault/archive/5a44fdb3bac50eff90900141e041f6003f7ff7da.tar.gz",
+        "sha256": "b5b950da883157955ff8777560dfbcb4a30e1c642385a2fd2784a8114ca73d2f",
+        "sizeBytes": 258386,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/laserufo__antigravity_agy-vault.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "developer-tools"
+        ],
+        "tags": [
+          "quota",
+          "devtools",
+          "gemini",
+          "gemini-4",
+          "nodejs"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-10T14:31:34Z"
+    },
+    {
       "id": "lawve-ai__antigravity-plugin",
       "canonicalName": "lawve",
       "scopedName": "lawve-ai--lawve",
@@ -54610,6 +54687,12 @@
     "lantingxin__magpie-usage": {
       "defaultBytes": 5894,
       "zhBytes": 5894,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "laserufo__antigravity_agy-vault": {
+      "defaultBytes": 7466,
+      "zhBytes": 7466,
       "enBytes": 0,
       "isBilingual": false
     },
