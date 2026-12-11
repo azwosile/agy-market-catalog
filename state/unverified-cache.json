@@ -24036,6 +24036,85 @@
       "updatedAt": "2026-11-13T04:22:27Z"
     },
     {
+      "id": "laserufo__antigravity_agy-thinking-translator",
+      "canonicalName": "agy-thinking-translator",
+      "scopedName": "laserufo--agy-thinking-translator",
+      "forceScopedInstall": true,
+      "displayName": "AGY Thinking Translator · 思考过程翻译",
+      "description": {
+        "zh": "把 Google Antigravity 中模型的思考过程、步骤标题和会话标题翻译成你的语言；翻译直接复用 Antigravity 账号下的内置模型（通过 agy CLI 无头调用），不需要额外配置第三方 API Key。",
+        "en": "Auto-translate model thinking blocks, step titles, and conversation titles in Google Antigravity using built-in models via agy CLI, running as a native Sidecar plugin without patching host files."
+      },
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "fdf5bf484f6542a9208e5bcd5a25ff2ea2fbfd29",
+      "repository": {
+        "url": "https://github.com/LaserUFO/Antigravity_AGY-Thinking-Translator",
+        "repositoryId": 1492550431,
+        "ownerId": 19631046,
+        "stars": 0,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-11T11:04:28Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/LaserUFO/Antigravity_AGY-Thinking-Translator/releases/download/v1.0.0/agy-thinking-translator.tar.gz",
+        "sha256": "893e42ede2c08e3cc9295f84deffb5963991d2351afb9c04f673bc26033f7ab7",
+        "sizeBytes": 91050,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/laserufo__antigravity_agy-thinking-translator.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "agents-reasoning"
+        ],
+        "tags": [
+          "reasoning",
+          "subagent",
+          "productivity",
+          "sidebar"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": false
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-11T11:04:42Z"
+    },
+    {
       "id": "laserufo__antigravity_agy-vault",
       "canonicalName": "agy-vault",
       "scopedName": "laserufo--agy-vault",
@@ -54687,6 +54766,12 @@
     "lantingxin__magpie-usage": {
       "defaultBytes": 5894,
       "zhBytes": 5894,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "laserufo__antigravity_agy-thinking-translator": {
+      "defaultBytes": 11705,
+      "zhBytes": 11705,
       "enBytes": 0,
       "isBilingual": false
     },
