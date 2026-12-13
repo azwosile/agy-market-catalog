@@ -1,0 +1,6 @@
+url: https://github.com/ClearloveUzi7/agy-agency-agents
+pluginRoot: .
+category: agents-reasoning
+description:
+  zh: "专家智能体工作台：内置 442 名中英文领域专家与 22 个专业部门，支持专家团协同（parallel/review/relay）、自带 API Key 的外部模型运行器（OpenAI/Anthropic/Gemini），以及快选与后台双视图 Sidebar 工作台。"
+  en: "Agency Agents workbench: 442 curated domain experts across 22 divisions with parallel/review/relay team orchestration, bring-your-own-key external model runners (OpenAI/Anthropic/Gemini), and a fast-pick plus full Sidebar workbench."
