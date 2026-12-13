@@ -3,5 +3,5 @@ pluginRoot: .
 category: writing-knowledge
 releaseAsset: agy-memory.tar.gz
 description:
-  zh: "哈基秘书（AGY Memory）：KV-Cache 友好的跨工作区轻量长期记忆插件，支持 8 位短 ID 限流路标、压缩防失忆、跨区主题 [[双链]]、多机双向 L3 原话双册同步、幂等凭据脱敏、借机零外流隔离、MCP 分级懒加载与原生可视化记忆面板。"
-  en: "KV-Cache-friendly cross-workspace long-term memory for Antigravity with compact short-ID roadmaps, compact recovery, [[wiki-linked]] topics, multi-device bidirectional L3 transcript sync, idempotent redaction, guest-mode isolation, graded MCP lazy loading, and an interactive dashboard."
+  zh: "哈基秘书（AGY Memory）：KV-Cache 友好的跨工作区轻量长期记忆插件。支持 8 位短 ID 限流路标、压缩防失忆、跨区主题 [[双链]]、L3 works 超 7 天透明无损压缩与多机双向云同步、幂等凭据脱敏、借机零外流隔离及 94KB 零依赖原生面板。"
+  en: "KV-Cache-friendly cross-workspace long-term memory for Antigravity with compact short-ID roadmaps, compact recovery, [[wiki-linked]] topics, automatic >7d L3 works lossless compression & multi-device sync, idempotent redaction, guest isolation, and a 94KB zero-dep dashboard."
