@@ -1,0 +1,9 @@
+url: https://github.com/weiplwei/ai-agent-studio
+pluginRoot: .
+category: agents-reasoning
+releaseAsset: antigravity-studio.tar.gz
+preservePaths:
+  - "data/**"
+description:
+  zh: "AI Agent Studio 反重力 Q版虚拟工作室：2.5D 等距视角多智能体虚拟公司与原生侧栏面板，完整集成 CrossPet 角色立绘、真实会话/Hook 数据驱动、零私有推理泄露与零额外模型消耗。"
+  en: "AI Agent Studio (Antigravity Edition): a 2.5D isometric Q-version multi-agent virtual studio and native Sidecar panel with full CrossPet sprites, real transcript/hook event tracking, zero thinking leakage, and zero extra model token cost."
