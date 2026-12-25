@@ -1,0 +1,7 @@
+url: https://github.com/cccscccc/antigravity-restart-now
+pluginRoot: .
+category: productivity
+releaseAsset: restart-now.tar.gz
+description:
+  zh: Antigravity 桌面版一键重启与关闭插件（支持 Windows 与 macOS），提供侧栏控制面板、/restart 命令与 AI 工具，支持预检、进程身份核验、优雅退出与分段回执诊断。
+  en: One-click restart and close plugin for Antigravity Desktop (Windows & macOS) with Sidebar UI, /restart slash command, preflight checks, safe relaunch, and timing receipts.
