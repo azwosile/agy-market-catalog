@@ -6198,7 +6198,7 @@
       }
     },
     "a16nights__antigravity-lanxi-memory": {
-      "latest": "2.12.1",
+      "latest": "2.12.2",
       "versions": {
         "1.5.3": {
           "gitTag": "v1.5.3",
@@ -8106,6 +8106,55 @@
             "name": "lanxi-memory",
             "displayName": "蓝汐——认知图谱长期记忆",
             "version": "2.12.1",
+            "description": "蓝汐——认知图谱长期记忆（Lanxi Memory）：主要为 Google Antigravity 打造、同时为 DeepSeek Harness（DSH）提供专门独立适配支持的纯本地零依赖长期记忆与认知图谱插件，融合五层 Markdown 真源文档与幂律潮汐遗忘曲线，内置 CJK FTS5 + 4 路 RRF 检索、双时态冲突演化、可原子回滚的批次事务日志、本机资源活地图（Local Atlas）、硬保护防失忆与「潮汐星海 2.0」可视化治理工作台。",
+            "logo": "assets/logo.svg",
+            "suggestedPrompts": [
+              "从蓝汐记忆库中检索之前记录的架构决策和偏好约定",
+              "把刚才定下的关键技术结论写入 knowledge 层并开启硬保护",
+              "查看当前蓝汐的待裁决冲突、事务时光机与活跃目标"
+            ],
+            "author": {
+              "name": "A16Nights",
+              "url": "https://github.com/A16Nights"
+            },
+            "homepage": "https://github.com/A16Nights/antigravity-lanxi-memory",
+            "repository": "https://github.com/A16Nights/antigravity-lanxi-memory"
+          },
+          "companion": null,
+          "capabilities": {
+            "badges": [
+              "global-rules",
+              "sidecar-ui",
+              "mcp-stdio",
+              "lifecycle-hooks"
+            ],
+            "rulesEstimatedTokens": 395,
+            "mcpServers": [
+              "lanxi-memory_lanxi-memory"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PreInvocation",
+              "SessionStart",
+              "Stop"
+            ],
+            "hostEnhancementKind": []
+          },
+          "stars": 7,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "2.12.2": {
+          "gitTag": "v2.12.2",
+          "commitSha": "6bc183c32caeca87b46e5112f7bab1a9efbea713",
+          "tarballUrl": "https://github.com/A16Nights/antigravity-lanxi-memory/archive/6bc183c32caeca87b46e5112f7bab1a9efbea713.tar.gz",
+          "sha256": "f52c3fdaf283783d3197a4f1526a64a823d666ddd11234d05b8f7895762746a2",
+          "sizeBytes": 893426,
+          "publishedAt": "2026-12-25T20:20:53Z",
+          "manifest": {
+            "name": "lanxi-memory",
+            "displayName": "蓝汐——认知图谱长期记忆",
+            "version": "2.12.2",
             "description": "蓝汐——认知图谱长期记忆（Lanxi Memory）：主要为 Google Antigravity 打造、同时为 DeepSeek Harness（DSH）提供专门独立适配支持的纯本地零依赖长期记忆与认知图谱插件，融合五层 Markdown 真源文档与幂律潮汐遗忘曲线，内置 CJK FTS5 + 4 路 RRF 检索、双时态冲突演化、可原子回滚的批次事务日志、本机资源活地图（Local Atlas）、硬保护防失忆与「潮汐星海 2.0」可视化治理工作台。",
             "logo": "assets/logo.svg",
             "suggestedPrompts": [
@@ -13427,7 +13476,7 @@
       }
     },
     "a16nights__antigravity-azure-wand": {
-      "latest": "1.8.0",
+      "latest": "1.8.1",
       "versions": {
         "1.3.2": {
           "gitTag": "v1.3.2",
@@ -14837,6 +14886,78 @@
             "name": "azure-wand",
             "displayName": "苍蓝魔杖——Windows 桌面与网页操控",
             "version": "1.8.0",
+            "description": "苍蓝魔杖——Windows 桌面与网页操控（Azure Wand）：集成本机原生实时感知直读与 DOM 直操引擎（零截图直读并可选直操 Edge/Chrome 登录态网页 DOM、桌面软件 UIA 文本、资源管理器路径与选中文件、剪贴板，全开关高度客制化）、30 项 Windows UIA / OCR / 后台网页 CDP / 高频微闭环工具（含动作变化回执与双模视觉定位通道 Pointer Lane）+ 独立输入 15 状态动态 AI 光标（严格不动真实鼠标、不抢焦点），支持 4 套苍蓝玻璃思考浮窗、自定义鼠标标签、Esc / Ctrl+Alt+Q 急停与高度可定制的苍蓝侧栏控制台。",
+            "logo": "assets/logo.svg",
+            "author": {
+              "name": "A16Nights",
+              "url": "https://github.com/A16Nights"
+            },
+            "homepage": "https://github.com/A16Nights/antigravity-azure-wand",
+            "repository": "https://github.com/A16Nights/antigravity-azure-wand",
+            "suggestedPrompts": [
+              "打开苍蓝魔杖控制面板并检查当前桌面操控引擎状态",
+              "列出我电脑上当前打开的窗口并读取指定窗口的界面结构",
+              "在低打扰模式下帮我打开并检查一个网页或桌面软件的状态"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "mcp-integrations",
+              "automation"
+            ],
+            "tags": [
+              "windows",
+              "uia",
+              "ocr",
+              "cdp",
+              "desktop-automation",
+              "live-sense",
+              "browser-extension",
+              "cursor",
+              "azure-suite"
+            ],
+            "minAntigravityVersion": "2.35.0",
+            "platforms": [
+              "win32"
+            ]
+          },
+          "capabilities": {
+            "badges": [
+              "global-rules",
+              "sidecar-ui",
+              "mcp-stdio",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 508,
+            "mcpServers": [
+              "azure-wand_azure-wand",
+              "azure-wand_azure-wand-independent",
+              "azure-wand_azure-wand-nav",
+              "azure-wand_azure-wand-sense"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [],
+            "hostEnhancementKind": [
+              "cdp"
+            ]
+          },
+          "stars": 5,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "1.8.1": {
+          "gitTag": "v1.8.1",
+          "commitSha": "0b65e6d09acbd4ef8a60203b9443ba9250fd9e64",
+          "tarballUrl": "https://github.com/A16Nights/antigravity-azure-wand/archive/0b65e6d09acbd4ef8a60203b9443ba9250fd9e64.tar.gz",
+          "sha256": "38cda81f9cbcc3ceefae097e589d39e9ae4918825fa1854126df8faabb1ce55d",
+          "sizeBytes": 9119597,
+          "publishedAt": "2026-12-25T21:37:33Z",
+          "manifest": {
+            "name": "azure-wand",
+            "displayName": "苍蓝魔杖——Windows 桌面与网页操控",
+            "version": "1.8.1",
             "description": "苍蓝魔杖——Windows 桌面与网页操控（Azure Wand）：集成本机原生实时感知直读与 DOM 直操引擎（零截图直读并可选直操 Edge/Chrome 登录态网页 DOM、桌面软件 UIA 文本、资源管理器路径与选中文件、剪贴板，全开关高度客制化）、30 项 Windows UIA / OCR / 后台网页 CDP / 高频微闭环工具（含动作变化回执与双模视觉定位通道 Pointer Lane）+ 独立输入 15 状态动态 AI 光标（严格不动真实鼠标、不抢焦点），支持 4 套苍蓝玻璃思考浮窗、自定义鼠标标签、Esc / Ctrl+Alt+Q 急停与高度可定制的苍蓝侧栏控制台。",
             "logo": "assets/logo.svg",
             "author": {
