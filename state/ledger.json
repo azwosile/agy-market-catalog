@@ -1234,7 +1234,10 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-23T05:20:06.609Z",
-      "nodeId": "R_kgDOWajavw"
+      "nodeId": "R_kgDOWajavw",
+      "missCount": 1,
+      "firstMissedAt": "2026-12-26T16:08:52.217Z",
+      "lastCheckedAt": "2026-12-26T16:08:52.217Z"
     },
     "ssh-vault": {
       "entrySlug": "iilloo__antigravity-ssh-vault",
