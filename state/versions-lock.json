@@ -30947,7 +30947,7 @@
       }
     },
     "ffainy__hakiaura": {
-      "latest": "1.7.0",
+      "latest": "1.8.0",
       "versions": {
         "1.0.0": {
           "gitTag": "v1.0.0",
@@ -31570,6 +31570,75 @@
             "name": "hakiaura",
             "displayName": "Hakiaura",
             "version": "1.7.0",
+            "description": "Multi-theme dark & light frosted-glass UI/UX suite for Antigravity desktop (Mossy Deep Forest & Sunlit Cream presets, Hakiaura settings modal, model color harmonizer, typography engine, periodic model selector, pixel/chibi Hakimi mascot, and WebGL2 home stage).",
+            "logo": "assets/logo.svg",
+            "author": {
+              "name": "farfaraway",
+              "url": "https://github.com/ffainy"
+            },
+            "homepage": "https://github.com/ffainy/Hakiaura",
+            "repository": "https://github.com/ffainy/Hakiaura",
+            "license": "MIT"
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "ui-themes"
+            ],
+            "tags": [
+              "theme",
+              "dark-theme",
+              "light-theme",
+              "typography",
+              "hud",
+              "periodic-table",
+              "mascot",
+              "hakimi",
+              "webgl2",
+              "cdp"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "hakiaura.tar.gz",
+            "preservePaths": [
+              "typography.jsonc",
+              "assets/avatars",
+              ".config"
+            ]
+          },
+          "capabilities": {
+            "badges": [
+              "sidecar-ui",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [],
+            "mcpRemoteDomains": [],
+            "hookEvents": [],
+            "hostEnhancementKind": [
+              "cdp"
+            ]
+          },
+          "stars": 1,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "1.8.0": {
+          "gitTag": "v1.8.0",
+          "commitSha": "1959c05894d8e8f5af265be0c61051b80b76f1ec",
+          "tarballUrl": "https://github.com/ffainy/Hakiaura/releases/download/v1.8.0/hakiaura.tar.gz",
+          "sha256": "ac9c84215c174ead7745c03c2807394511114aa9c5e811fb29977420d8671671",
+          "sizeBytes": 7930150,
+          "publishedAt": "2026-12-26T00:34:33Z",
+          "manifest": {
+            "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+            "name": "hakiaura",
+            "displayName": "Hakiaura",
+            "version": "1.8.0",
             "description": "Multi-theme dark & light frosted-glass UI/UX suite for Antigravity desktop (Mossy Deep Forest & Sunlit Cream presets, Hakiaura settings modal, model color harmonizer, typography engine, periodic model selector, pixel/chibi Hakimi mascot, and WebGL2 home stage).",
             "logo": "assets/logo.svg",
             "author": {
