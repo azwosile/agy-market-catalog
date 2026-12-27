@@ -1,0 +1,6 @@
+url: https://github.com/HFZL4444/agy-bili
+pluginRoot: .
+category: creative-media
+description:
+  zh: "100% 只读、字幕优先的 B 站 AI 阅读插件与 MCP 服务：本地扫码自动续期、直连防 -352 风控、官方 AI 摘要与分页字幕、热评与最新评论避坑雷达、观看历史/收藏夹直读，以及按需 FFmpeg 6 宫格故事板与音轨提取。"
+  en: "100% read-only, transcript-first Bilibili plugin & MCP server for Antigravity: persistent QR login with auto-refresh, direct-first proxy resilience, official AI summary & paged subtitles, hot/latest comment radar, history/favorites feeds, and on-demand FFmpeg storyboards & audio."
