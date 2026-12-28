@@ -1,0 +1,7 @@
+url: https://github.com/Aperfish/agy-corner-dots
+pluginRoot: .
+category: ui-themes
+releaseAsset: agy-corner-dots.tar.gz
+description:
+  zh: Claude 六态语义思考与加载动效（default/search/write/read/code/think），支持动态循环 Hub 过渡与原生侧栏 6 宫格预览；零外部依赖、独立命名空间，广泛兼容 Obsidian Prism 等主流主题插件与所有官方市场亮暗主题。
+  en: Claude six-state semantic loading animation (Corner Dots) with moving-loop Hub transitions and a native 6-tile sidebar playground. Zero-dependency, non-destructive, and widely compatible with Obsidian Prism and all AGY marketplace themes.
