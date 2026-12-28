@@ -1,0 +1,6 @@
+url: https://github.com/bolantha/agy-hajimi-widget
+pluginRoot: .
+category: ui-themes
+description:
+  zh: 面向 Antigravity 桌面的哈基米娘浮窗挂件：实时额度气泡、逐模型 token 账本、提醒、音效与可拖拽编辑的自定义气泡框。
+  en: Hajimi-chan desktop widget for Antigravity with live quota bubbles, a per-model token ledger, reminders, sounds and a draggable speech-bubble frame editor.
