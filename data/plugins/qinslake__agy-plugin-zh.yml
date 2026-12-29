@@ -1,0 +1,7 @@
+url: https://github.com/qinslake/agy-plugin-zh
+pluginRoot: .
+category: ui-themes
+releaseAsset: agy-plugin-zh.tar.gz
+description:
+  zh: 自动将 Antigravity 插件页面（插件市场、已安装与详情）翻译为简体中文，内置精校词典、本地缓存与免费在线翻译兜底，支持一键切换原文。
+  en: Real-time Simplified Chinese localization for Antigravity Plugins & Marketplace pages via CDP bridge, curated dictionary, local cache, and free translation fallback.
