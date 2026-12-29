@@ -1,0 +1,7 @@
+url: https://github.com/ffainy/Hakiprism
+pluginRoot: .
+category: monitoring-quota
+releaseAsset: hakiprism.tar.gz
+description:
+  zh: Hakiprism：面向 Antigravity 的原生零 CDP 上下文棱镜与诊断插件，提供全局与实时上下文 Token 拆解、缓存命中率、提示词预算审计、请求日志、时间线、文件与命令活动、多代理舰队视图、内联 /prism MCP App 及 agy CLI 状态栏。
+  en: "Hakiprism: native zero-CDP context prism and diagnostics plugin for Antigravity with global and live token breakdowns, cache hit rates, prompt budget audits, request logs, timelines, file/command activity, multi-agent fleet views, inline /prism MCP App, and an agy CLI statusLine."
