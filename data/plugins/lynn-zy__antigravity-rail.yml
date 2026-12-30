@@ -1,0 +1,6 @@
+url: https://github.com/Lynn-zy/antigravity-rail
+pluginRoot: .
+category: developer-tools
+description:
+  zh: Antigravity 零依赖行为护栏：支持 900/700/500 档分段写入限制、先回话与途中汇报督促、工具摘要语言自动匹配，配套中英双语侧边栏实时控制面板。
+  en: Zero-dependency Antigravity agent guardrails with live side-pane controls for chunked writes (500/700/900 presets), responsive progress replies, and user-language tool summaries.
