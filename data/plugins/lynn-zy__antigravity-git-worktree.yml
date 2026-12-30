@@ -1,0 +1,6 @@
+url: https://github.com/Lynn-zy/antigravity-git-worktree
+pluginRoot: .
+category: developer-tools
+description:
+  zh: Antigravity 2.0 辅助栏中的 VS Code 风格源代码管理与内联 SVG 提交图表，自动跟随当前对话的 Worktree，零依赖即装即用。
+  en: VS Code-style Source Control and inline SVG Commit Graph in the Antigravity Auxiliary Pane, automatically following the active conversation Worktree.
