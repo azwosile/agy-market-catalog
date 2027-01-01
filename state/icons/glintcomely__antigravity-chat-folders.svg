@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="cf-back" x1="16" y1="26" x2="112" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cf-front" x1="18" y1="44" x2="110" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <!-- Folder back tab -->
+  <path d="M16 38C16 30.268 22.268 24 30 24H49.373C52.555 24 55.608 25.264 57.858 27.515L63.343 33C64.844 34.5 66.879 35.343 69 35.343H98C105.732 35.343 112 41.611 112 49.343V90C112 97.732 105.732 104 98 104H30C22.268 104 16 97.732 16 90V38Z" fill="url(#cf-back)"/>
+  <!-- Chat cards peeking out -->
+  <rect x="30" y="39" width="68" height="22" rx="7" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="38" y="47" width="32" height="5" rx="2.5" fill="#6366F1" fill-opacity="0.65"/>
+  <!-- Folder front flap -->
+  <rect x="16" y="49" width="96" height="55" rx="14" fill="url(#cf-front)"/>
+  <!-- Subtle top highlight -->
+  <path d="M30 50.5H98C104.904 50.5 110.5 56.096 110.5 63V64.5H17.5V63C17.5 56.096 23.096 50.5 30 50.5Z" fill="#FFFFFF" fill-opacity="0.18"/>
+  <!-- Minimal chat bubble emblem -->
+  <path d="M47 69C47 65.686 49.686 63 53 63H75C78.314 63 81 65.686 81 69V79C81 82.314 78.314 85 75 85H61.5L52.8 90.8C51.67 91.553 50.156 90.743 50.156 89.386V85H53C49.686 85 47 82.314 47 79V69Z" fill="#FFFFFF" fill-opacity="0.96"/>
+  <circle cx="57" cy="74" r="2.6" fill="#4F46E5"/>
+  <circle cx="64" cy="74" r="2.6" fill="#4F46E5"/>
+  <circle cx="71" cy="74" r="2.6" fill="#4F46E5"/>
+</svg>

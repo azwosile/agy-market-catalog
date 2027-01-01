@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Agent Pulse">
+  <title>Agent Pulse</title>
+  <defs>
+    <linearGradient id="ap-logo-grad" x1="8" y1="32" x2="56" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <path d="M 8 33 H 18 L 24.5 18 L 33 46 L 41 25 L 46 33 H 56" stroke="url(#ap-logo-grad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

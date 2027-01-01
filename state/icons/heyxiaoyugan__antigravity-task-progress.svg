@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tp-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#tp-grad)"/>
+  <circle cx="40" cy="44" r="7" fill="#FFFFFF"/>
+  <path d="M36.5 44 L39 46.5 L44 41.5" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="55" y="40" width="44" height="8" rx="4" fill="#FFFFFF" opacity="0.96"/>
+
+  <circle cx="40" cy="66" r="7" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="40" cy="66" r="3" fill="#FFFFFF"/>
+  <rect x="55" y="62" width="36" height="8" rx="4" fill="#FFFFFF" opacity="0.88"/>
+
+  <circle cx="40" cy="88" r="6" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.55"/>
+  <rect x="55" y="84" width="26" height="8" rx="4" fill="#FFFFFF" opacity="0.55"/>
+</svg>

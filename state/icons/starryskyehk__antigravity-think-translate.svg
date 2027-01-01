@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="思译 ThinkTranslate">
+  <defs>
+    <linearGradient id="ttBubbleGrad" x1="16" y1="14" x2="112" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="ttRimGrad" x1="16" y1="14" x2="112" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main thought bubble body (~10% margin: x 14..114, y 14..96) -->
+  <path
+    d="M36 16 H92 C104.15 16 114 25.85 114 38 V68 C114 80.15 104.15 90 92 90 H52 L34 102 C31.6 103.6 28.5 101.9 28.5 99 V89.5 C20.1 87.3 14 79.6 14 70.5 V38 C14 25.85 23.85 16 36 16 Z"
+    fill="url(#ttBubbleGrad)"
+    stroke="url(#ttRimGrad)"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft inner top highlight for depth on light & dark backgrounds -->
+  <path
+    d="M37 22 H91 C100.39 22 108 29.61 108 39 V44 C108 33 99.5 27 89 27 H39 C28.5 27 20 33 20 44 V39 C20 29.61 27.61 22 37 22 Z"
+    fill="#FFFFFF"
+    fill-opacity="0.16"
+  />
+
+  <!-- Trailing thought dots -->
+  <circle cx="24" cy="109" r="5.5" fill="#4F46E5" stroke="#E0E7FF" stroke-width="1.5"/>
+  <circle cx="15" cy="115" r="3.2" fill="#0EA5E9" stroke="#E0F2FE" stroke-width="1"/>
+
+  <!-- Subtle sparkle accent representing AI thinking -->
+  <path
+    d="M95 29 L96.8 33.7 L101.5 35.5 L96.8 37.3 L95 42 L93.2 37.3 L88.5 35.5 L93.2 33.7 Z"
+    fill="#FFFFFF"
+    fill-opacity="0.92"
+  />
+
+  <!-- Crisp geometric "译" character (path-free fallback via clean bold CJK font + subtle vector underline) -->
+  <text
+    x="62"
+    y="71"
+    text-anchor="middle"
+    font-family="'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif"
+    font-size="48"
+    font-weight="700"
+    fill="#FFFFFF"
+    letter-spacing="0"
+  >译</text>
+</svg>
