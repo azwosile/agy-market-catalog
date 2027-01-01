@@ -235999,6 +235999,92 @@
       "updatedAt": "2026-11-25T07:08:56Z"
     },
     {
+      "id": "windfall339__persistent-mode",
+      "canonicalName": "persistent-mode",
+      "scopedName": "windfall339--persistent-mode",
+      "forceScopedInstall": true,
+      "displayName": "Persistent Mode",
+      "description": {
+        "zh": "为 Google Antigravity 与 VS Code 打造的本地「∞ Persistent 持续执行模式」完整工具链，让 AI 助手能够按清单持续推进复杂任务、自动验收、防止中途停工或陷入死循环。",
+        "en": "Workspace Persistent Mode (∞) control panel, per-conversation progress tracker, Stop Hook auto-verification & conflict detection for Google Antigravity."
+      },
+      "version": "0.1.0",
+      "gitTag": "v0.1.0",
+      "commitSha": "49b4c9fdb880b9b8e47dd53e3b0293869959f184",
+      "repository": {
+        "url": "https://github.com/Windfall339/persistent-mode",
+        "repositoryId": 1520382150,
+        "ownerId": 307357913,
+        "stars": 0,
+        "pluginRoot": ".",
+        "pushedAt": "2027-01-01T10:12:09Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Windfall339/persistent-mode/archive/49b4c9fdb880b9b8e47dd53e3b0293869959f184.tar.gz",
+        "sha256": "a459e304c25e6ea81cf8428dbb2c10cba3e1f2dd76894ab7240f2876cb50065e",
+        "sizeBytes": 56839,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/windfall339__persistent-mode.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "developer-tools"
+        ],
+        "tags": [
+          "devtools",
+          "ai-agent",
+          "nodejs",
+          "persistent-mode",
+          "stop-hook"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 514,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "Stop"
+        ],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": [
+          "local-hooks"
+        ]
+      },
+      "capabilitySchemaVersion": 2,
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": false
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2027-01-01T10:12:09Z"
+    },
+    {
       "id": "wingkit123__agy-cache-guard",
       "canonicalName": "cache-guard",
       "scopedName": "wingkit123--cache-guard",
@@ -274940,6 +275026,12 @@
     "willian-wu__antigravity-token-tracker": {
       "defaultBytes": 7679,
       "zhBytes": 7679,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "windfall339__persistent-mode": {
+      "defaultBytes": 8181,
+      "zhBytes": 8181,
       "enBytes": 0,
       "isBilingual": false
     },
