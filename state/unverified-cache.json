@@ -110709,6 +110709,87 @@
       "updatedAt": "2026-12-15T12:45:53Z"
     },
     {
+      "id": "jaraxit__project-agy--agy-console",
+      "canonicalName": "pulse-console",
+      "scopedName": "jaraxit--pulse-console",
+      "forceScopedInstall": true,
+      "displayName": "AgyConsole",
+      "description": {
+        "zh": "Realtime terminal-style live code diff, thoughts, file reads, waits, and Swarm console for Antigravity.",
+        "en": "Realtime terminal-style live code diff, thoughts, file reads, waits, and Swarm console for Antigravity."
+      },
+      "version": "1.1.0",
+      "gitTag": "v2.4.7.3",
+      "commitSha": "494f637599f8638bf6c79b9bb7de92846d0b42fa",
+      "repository": {
+        "url": "https://github.com/Jaraxit/project-agy",
+        "repositoryId": 1512061601,
+        "ownerId": 373728339,
+        "stars": 6,
+        "pluginRoot": "agy-console",
+        "pushedAt": "2027-01-01T14:53:32Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Jaraxit/project-agy/archive/494f637599f8638bf6c79b9bb7de92846d0b42fa.tar.gz",
+        "sha256": "5576ae773f58a41f7600590b12ebe9d97be5600b7b341247cc9b789fa25da24b",
+        "sizeBytes": 5442568,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/jaraxit__project-agy--agy-console.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media",
+          "automation"
+        ],
+        "tags": [
+          "swarm",
+          "media",
+          "automation",
+          "ai-assistant",
+          "android"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [],
+        "themesPreview": [],
+        "reviewReasons": []
+      },
+      "capabilitySchemaVersion": 2,
+      "authenticity": {
+        "score": 0.9998,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2027-01-01T03:33:41Z"
+    },
+    {
       "id": "jasona__mission-control",
       "canonicalName": "mission-control",
       "scopedName": "jasona--mission-control",
@@ -265901,6 +265982,12 @@
       "defaultBytes": 6576,
       "zhBytes": 6576,
       "enBytes": 0,
+      "isBilingual": false
+    },
+    "jaraxit__project-agy--agy-console": {
+      "defaultBytes": 4157,
+      "zhBytes": 0,
+      "enBytes": 4157,
       "isBilingual": false
     },
     "jasona__mission-control": {
