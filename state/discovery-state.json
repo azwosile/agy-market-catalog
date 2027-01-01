@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "runCount": 14,
+  "runCount": 15,
   "watermarks": {
     "Q1-topic-plural": "2026-12-31T20:12:09Z",
-    "Q2-name-plural": "2026-12-31T20:12:09Z",
+    "Q2-name-plural": "2027-01-01T07:37:25Z",
     "Q2-name-agy-prefix": "2026-12-31T20:12:09Z",
-    "Q2-topic-google-antigravity-qualified": "2026-12-31T20:12:09Z",
+    "Q2-topic-google-antigravity-qualified": "2027-01-01T07:37:25Z",
     "Q2-readme-antigravity-sidecar": "2026-12-24T14:21:17Z",
-    "Q-auto-topic:mcp-app": "2026-12-31T20:12:09Z",
-    "Q2-name-singular": "2026-12-24T14:21:17Z",
+    "Q-auto-topic:mcp-app": "2027-01-01T07:37:25Z",
+    "Q2-name-singular": "2027-01-01T07:37:25Z",
     "Q-auto-topic:antigravity-skills": "2026-12-31T07:19:01Z",
     "Q1-topic-singular": "2026-12-16T08:49:15Z",
     "Q2-topic-antigravity-qualified": "2026-12-16T08:49:15Z",
@@ -16,12 +16,12 @@
     "Q2-readme-antigravity-mcp-rules": "2026-12-16T08:49:15Z",
     "Q2-readme-antigravity-mcp-plugins-dir": "2026-12-16T08:49:15Z",
     "Q-auto-topic:zh-tw": "2026-12-28T10:49:00Z",
-    "Q-auto-topic:ai-ide": "2026-12-28T10:49:00Z",
+    "Q-auto-topic:ai-ide": "2027-01-01T07:37:25Z",
     "Q-auto-topic:antigravity-themes": "2026-12-29T20:27:36Z",
     "Q-auto-topic:animated-wallpaper": "2026-12-29T07:39:39Z",
     "Q-auto-topic:ui-theme": "2026-12-31T07:19:01Z",
     "Q-auto-topic:antigravity-app": "2026-12-28T22:57:44Z",
-    "Q-auto-topic:antigravity-theme": "2026-12-31T20:12:09Z",
+    "Q-auto-topic:antigravity-theme": "2027-01-01T07:37:25Z",
     "Q-auto-topic:svg-wallpaper": "2026-12-30T19:53:17Z",
     "Q-auto-topic:antigravity-studio": "2026-12-29T07:39:39Z",
     "Q-auto-topic:composer-pet": "2026-12-29T07:39:39Z",
@@ -29,7 +29,8 @@
     "Q-auto-topic:light-theme": "2026-12-28T22:57:44Z",
     "Q-auto-topic:midudev": "2026-12-29T20:27:36Z",
     "Q-auto-topic:statusline": "2026-12-17T13:44:42Z",
-    "Q-auto-topic:agy-skill": "2026-12-31T20:12:09Z"
+    "Q-auto-topic:agy-skill": "2026-12-31T20:12:09Z",
+    "Q-auto-topic:gemini-cli-extension": "2026-12-17T13:44:42Z"
   },
   "pendingIntervals": {
     "Q1-topic-singular": [
@@ -112,19 +113,26 @@
         "sizeClause": "",
         "startPage": 7,
         "isIncremental": true
-      }
-    ],
-    "Q1-topic-plural": [],
-    "Q2-name-singular": [
+      },
       {
-        "loMs": 1798121177000,
-        "hiMs": 1798747929927,
+        "loMs": 1797410055000,
+        "hiMs": 1798099550303,
         "starClause": "",
         "sizeClause": "",
-        "startPage": 2,
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798099551303,
+        "hiMs": 1798789045607,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 6,
         "isIncremental": true
       }
     ],
+    "Q1-topic-plural": [],
+    "Q2-name-singular": [],
     "Q2-name-plural": [],
     "Q2-name-agy-prefix": [],
     "Q2-readme-plugin-json": [
@@ -303,6 +311,54 @@
         "sizeClause": "",
         "startPage": 5,
         "isIncremental": true
+      },
+      {
+        "loMs": 1797410055000,
+        "hiMs": 1798099550303,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798099551303,
+        "hiMs": 1798444298455,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798444299455,
+        "hiMs": 1798616672531,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798616673531,
+        "hiMs": 1798702859569,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798702860569,
+        "hiMs": 1798745953088,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798745954088,
+        "hiMs": 1798789045607,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
       }
     ],
     "Q2-topic-antigravity-qualified": [
@@ -345,10 +401,35 @@
         "sizeClause": "",
         "startPage": 1,
         "isIncremental": false
+      },
+      {
+        "loMs": 1797410055000,
+        "hiMs": 1798099550303,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798099551303,
+        "hiMs": 1798789045607,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
       }
     ],
     "Q2-topic-google-antigravity-qualified": [],
-    "Q2-readme-antigravity-sidecar": [],
+    "Q2-readme-antigravity-sidecar": [
+      {
+        "loMs": 1798121177000,
+        "hiMs": 1798789045607,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 2,
+        "isIncremental": true
+      }
+    ],
     "Q2-readme-antigravity-mcp-rules": [
       {
         "loMs": 1735689600000,
@@ -409,6 +490,14 @@
       {
         "loMs": 1797410055000,
         "hiMs": 1798747929927,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 4,
+        "isIncremental": true
+      },
+      {
+        "loMs": 1797410055000,
+        "hiMs": 1798789045607,
         "starClause": "",
         "sizeClause": "",
         "startPage": 4,
@@ -559,6 +648,22 @@
         "sizeClause": "",
         "startPage": 3,
         "isIncremental": true
+      },
+      {
+        "loMs": 1797410055000,
+        "hiMs": 1798099550303,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1798099551303,
+        "hiMs": 1798789045607,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 3,
+        "isIncremental": true
       }
     ],
     "Q-auto-topic:gemini-cli-extension": [
@@ -617,14 +722,6 @@
         "sizeClause": "",
         "startPage": 1,
         "isIncremental": false
-      },
-      {
-        "loMs": 1797032072507,
-        "hiMs": 1797515082102,
-        "starClause": "",
-        "sizeClause": "",
-        "startPage": 5,
-        "isIncremental": true
       }
     ],
     "Q-auto-topic:antigravity-skills": [],
@@ -1220,6 +1317,14 @@
       },
       {
         "loMs": 1790609274617,
+        "hiMs": 1794532107518,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1794532108518,
         "hiMs": 1798454940420,
         "starClause": "",
         "sizeClause": "",
@@ -1334,6 +1439,14 @@
       },
       {
         "loMs": 1790609274617,
+        "hiMs": 1794532107518,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1794532108518,
         "hiMs": 1798454940420,
         "starClause": "",
         "sizeClause": "",
@@ -1368,6 +1481,14 @@
       },
       {
         "loMs": 1790609274617,
+        "hiMs": 1794532107518,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1794532108518,
         "hiMs": 1798454940420,
         "starClause": "",
         "sizeClause": "",
@@ -1689,10 +1810,10 @@
     "arms": {
       "code:C1-schema": {
         "discountedReward": 0,
-        "discountedCost": 2.636676,
-        "discountedPulls": 2.636676,
+        "discountedCost": 2.425742,
+        "discountedPulls": 2.425742,
         "totalPulls": 6,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C10-plugin-agy": {
@@ -1700,7 +1821,7 @@
         "discountedCost": 0,
         "discountedPulls": 0,
         "totalPulls": 0,
-        "runsSinceLastPull": 14,
+        "runsSinceLastPull": 15,
         "lastPulledAt": null
       },
       "code:C11-skill-agy": {
@@ -1708,7 +1829,7 @@
         "discountedCost": 0,
         "discountedPulls": 0,
         "totalPulls": 0,
-        "runsSinceLastPull": 14,
+        "runsSinceLastPull": 15,
         "lastPulledAt": null
       },
       "code:C12-rules-agy": {
@@ -1716,528 +1837,528 @@
         "discountedCost": 0,
         "discountedPulls": 0,
         "totalPulls": 0,
-        "runsSinceLastPull": 14,
+        "runsSinceLastPull": 15,
         "lastPulledAt": null
       },
       "code:C13-theme-seeds": {
-        "discountedReward": 38.210833,
-        "discountedCost": 8.579628,
-        "discountedPulls": 8.579628,
-        "totalPulls": 11,
+        "discountedReward": 35.153966,
+        "discountedCost": 8.893258,
+        "discountedPulls": 8.893258,
+        "totalPulls": 12,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "code:C14-theme-palette": {
-        "discountedReward": 0.906237,
-        "discountedCost": 4.339599,
-        "discountedPulls": 4.339599,
-        "totalPulls": 6,
-        "runsSinceLastPull": 1,
-        "lastPulledAt": "2026-12-31T07:19:01.340Z"
+        "discountedReward": 0.833738,
+        "discountedCost": 4.992431,
+        "discountedPulls": 4.992431,
+        "totalPulls": 7,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "code:C15-theme-chatcol": {
-        "discountedReward": 10.970772,
-        "discountedCost": 2.911398,
-        "discountedPulls": 2.911398,
+        "discountedReward": 10.09311,
+        "discountedCost": 2.678486,
+        "discountedPulls": 2.678486,
         "totalPulls": 4,
-        "runsSinceLastPull": 1,
+        "runsSinceLastPull": 2,
         "lastPulledAt": "2026-12-31T07:19:01.340Z"
       },
       "code:C2-sidecar": {
-        "discountedReward": 8.930859,
-        "discountedCost": 6.782112,
-        "discountedPulls": 6.782112,
+        "discountedReward": 8.21639,
+        "discountedCost": 6.239543,
+        "discountedPulls": 6.239543,
         "totalPulls": 15,
-        "runsSinceLastPull": 6,
+        "runsSinceLastPull": 7,
         "lastPulledAt": "2026-12-28T10:49:00.420Z"
       },
       "code:C3-companion": {
         "discountedReward": 0,
-        "discountedCost": 2.715505,
-        "discountedPulls": 2.715505,
+        "discountedCost": 2.498265,
+        "discountedPulls": 2.498265,
         "totalPulls": 6,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C4-dotdir": {
-        "discountedReward": 0.726973,
-        "discountedCost": 3.27843,
-        "discountedPulls": 3.27843,
+        "discountedReward": 0.668815,
+        "discountedCost": 3.016156,
+        "discountedPulls": 3.016156,
         "totalPulls": 8,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C5a-agents": {
         "discountedReward": 0,
-        "discountedCost": 2.80119,
-        "discountedPulls": 2.80119,
+        "discountedCost": 2.577095,
+        "discountedPulls": 2.577095,
         "totalPulls": 6,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C5b-agent": {
         "discountedReward": 0,
-        "discountedCost": 2.272759,
-        "discountedPulls": 2.272759,
+        "discountedCost": 2.090938,
+        "discountedPulls": 2.090938,
         "totalPulls": 5,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C6a-sidecar-uri": {
         "discountedReward": 0,
-        "discountedCost": 2.272759,
-        "discountedPulls": 2.272759,
+        "discountedCost": 2.090938,
+        "discountedPulls": 2.090938,
         "totalPulls": 5,
-        "runsSinceLastPull": 7,
+        "runsSinceLastPull": 8,
         "lastPulledAt": "2026-12-24T14:21:17.996Z"
       },
       "code:C6b-custom-uri": {
         "discountedReward": 0,
-        "discountedCost": 1.714911,
-        "discountedPulls": 1.714911,
+        "discountedCost": 1.577718,
+        "discountedPulls": 1.577718,
         "totalPulls": 4,
-        "runsSinceLastPull": 8,
+        "runsSinceLastPull": 9,
         "lastPulledAt": "2026-12-23T14:19:08.520Z"
       },
       "code:C7-hooks": {
         "discountedReward": 0,
-        "discountedCost": 1.714911,
-        "discountedPulls": 1.714911,
+        "discountedCost": 1.577718,
+        "discountedPulls": 1.577718,
         "totalPulls": 4,
-        "runsSinceLastPull": 8,
+        "runsSinceLastPull": 9,
         "lastPulledAt": "2026-12-23T14:19:08.520Z"
       },
       "code:C8-mcp": {
         "discountedReward": 0,
-        "discountedCost": 1.714911,
-        "discountedPulls": 1.714911,
+        "discountedCost": 1.577718,
+        "discountedPulls": 1.577718,
         "totalPulls": 4,
-        "runsSinceLastPull": 8,
+        "runsSinceLastPull": 9,
         "lastPulledAt": "2026-12-23T14:19:08.520Z"
       },
       "code:C9-prompts": {
-        "discountedReward": 0.114896,
-        "discountedCost": 2.482215,
-        "discountedPulls": 2.482215,
+        "discountedReward": 0.105704,
+        "discountedCost": 2.283638,
+        "discountedPulls": 2.283638,
         "totalPulls": 6,
-        "runsSinceLastPull": 8,
+        "runsSinceLastPull": 9,
         "lastPulledAt": "2026-12-23T14:19:08.520Z"
       },
       "Q-auto-topic:agy-skill": {
-        "discountedReward": 2.1325,
-        "discountedCost": 1.92,
-        "discountedPulls": 1.92,
+        "discountedReward": 1.9619,
+        "discountedCost": 1.7664,
+        "discountedPulls": 1.7664,
         "totalPulls": 2,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q-auto-topic:ai-coding": {
-        "discountedReward": 0.8464,
-        "discountedCost": 3.927014,
-        "discountedPulls": 3.927014,
+        "discountedReward": 0.778688,
+        "discountedCost": 3.612853,
+        "discountedPulls": 3.612853,
         "totalPulls": 8,
-        "runsSinceLastPull": 2,
+        "runsSinceLastPull": 3,
         "lastPulledAt": "2026-12-30T19:53:17.241Z"
       },
       "Q-auto-topic:ai-ide": {
-        "discountedReward": 0.68215,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
-        "totalPulls": 3,
-        "runsSinceLastPull": 6,
-        "lastPulledAt": "2026-12-28T10:49:00.420Z"
+        "discountedReward": 2.627578,
+        "discountedCost": 2.67354,
+        "discountedPulls": 2.67354,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:animated-wallpaper": {
-        "discountedReward": 2.280996,
-        "discountedCost": 2.693638,
-        "discountedPulls": 2.693638,
+        "discountedReward": 2.098516,
+        "discountedCost": 2.478147,
+        "discountedPulls": 2.478147,
         "totalPulls": 4,
-        "runsSinceLastPull": 4,
+        "runsSinceLastPull": 5,
         "lastPulledAt": "2026-12-29T07:39:39.869Z"
       },
       "Q-auto-topic:antigravity-app": {
+        "discountedReward": 0.018948,
+        "discountedCost": 0.606355,
+        "discountedPulls": 0.606355,
+        "totalPulls": 1,
+        "runsSinceLastPull": 6,
+        "lastPulledAt": "2026-12-28T22:57:44.914Z"
+      },
+      "Q-auto-topic:antigravity-skills": {
+        "discountedReward": 5.695963,
+        "discountedCost": 4.82692,
+        "discountedPulls": 4.82692,
+        "totalPulls": 10,
+        "runsSinceLastPull": 2,
+        "lastPulledAt": "2026-12-31T07:19:01.340Z"
+      },
+      "Q-auto-topic:antigravity-studio": {
         "discountedReward": 0.020596,
         "discountedCost": 0.659082,
         "discountedPulls": 0.659082,
         "totalPulls": 1,
         "runsSinceLastPull": 5,
-        "lastPulledAt": "2026-12-28T22:57:44.914Z"
-      },
-      "Q-auto-topic:antigravity-skills": {
-        "discountedReward": 6.191264,
-        "discountedCost": 5.246652,
-        "discountedPulls": 5.246652,
-        "totalPulls": 10,
-        "runsSinceLastPull": 1,
-        "lastPulledAt": "2026-12-31T07:19:01.340Z"
-      },
-      "Q-auto-topic:antigravity-studio": {
-        "discountedReward": 0.022387,
-        "discountedCost": 0.716393,
-        "discountedPulls": 0.716393,
-        "totalPulls": 1,
-        "runsSinceLastPull": 4,
         "lastPulledAt": "2026-12-29T07:39:39.869Z"
       },
       "Q-auto-topic:antigravity-theme": {
-        "discountedReward": 25.90278,
-        "discountedCost": 4.920563,
-        "discountedPulls": 4.920563,
-        "totalPulls": 6,
+        "discountedReward": 23.830558,
+        "discountedCost": 5.526918,
+        "discountedPulls": 5.526918,
+        "totalPulls": 7,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:antigravity-themes": {
-        "discountedReward": 1.738639,
-        "discountedCost": 2.154163,
-        "discountedPulls": 2.154163,
+        "discountedReward": 1.599548,
+        "discountedCost": 1.98183,
+        "discountedPulls": 1.98183,
         "totalPulls": 3,
-        "runsSinceLastPull": 3,
+        "runsSinceLastPull": 4,
         "lastPulledAt": "2026-12-29T20:27:36.131Z"
       },
       "Q-auto-topic:claude-skills": {
-        "discountedReward": 2.5392,
-        "discountedCost": 4.105329,
-        "discountedPulls": 4.105329,
+        "discountedReward": 2.336064,
+        "discountedCost": 3.776903,
+        "discountedPulls": 3.776903,
         "totalPulls": 8,
-        "runsSinceLastPull": 2,
+        "runsSinceLastPull": 3,
         "lastPulledAt": "2026-12-30T19:53:17.241Z"
       },
       "Q-auto-topic:codex-skill": {
-        "discountedReward": 6.072,
-        "discountedCost": 5.2992,
-        "discountedPulls": 5.2992,
+        "discountedReward": 5.58624,
+        "discountedCost": 4.875264,
+        "discountedPulls": 4.875264,
         "totalPulls": 6,
-        "runsSinceLastPull": 1,
+        "runsSinceLastPull": 2,
         "lastPulledAt": "2026-12-31T07:19:01.340Z"
       },
       "Q-auto-topic:coding-agent": {
-        "discountedReward": 1.6928,
-        "discountedCost": 4.105329,
-        "discountedPulls": 4.105329,
+        "discountedReward": 1.557376,
+        "discountedCost": 3.776903,
+        "discountedPulls": 3.776903,
         "totalPulls": 8,
-        "runsSinceLastPull": 2,
+        "runsSinceLastPull": 3,
         "lastPulledAt": "2026-12-30T19:53:17.241Z"
       },
       "Q-auto-topic:coding-assistant": {
-        "discountedReward": 0.73878,
-        "discountedCost": 2.149179,
-        "discountedPulls": 2.149179,
-        "totalPulls": 3,
-        "runsSinceLastPull": 4,
-        "lastPulledAt": "2026-12-29T07:39:39.869Z"
-      },
-      "Q-auto-topic:color-scheme": {
-        "discountedReward": 0.597293,
-        "discountedCost": 1.977245,
-        "discountedPulls": 1.977245,
-        "totalPulls": 3,
-        "runsSinceLastPull": 5,
-        "lastPulledAt": "2026-12-28T22:57:44.914Z"
-      },
-      "Q-auto-topic:composer-pet": {
-        "discountedReward": 0.022387,
-        "discountedCost": 0.716393,
-        "discountedPulls": 0.716393,
-        "totalPulls": 1,
-        "runsSinceLastPull": 4,
-        "lastPulledAt": "2026-12-29T07:39:39.869Z"
-      },
-      "Q-auto-topic:context-window": {
-        "discountedReward": 7.118403,
-        "discountedCost": 6.000614,
-        "discountedPulls": 6.000614,
-        "totalPulls": 10,
-        "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
-      },
-      "Q-auto-topic:customization": {
-        "discountedReward": 0,
-        "discountedCost": 1.977245,
-        "discountedPulls": 1.977245,
-        "totalPulls": 3,
-        "runsSinceLastPull": 5,
-        "lastPulledAt": "2026-12-28T22:57:44.914Z"
-      },
-      "Q-auto-topic:dark-theme": {
         "discountedReward": 0.679678,
         "discountedCost": 1.977245,
         "discountedPulls": 1.977245,
         "totalPulls": 3,
         "runsSinceLastPull": 5,
+        "lastPulledAt": "2026-12-29T07:39:39.869Z"
+      },
+      "Q-auto-topic:color-scheme": {
+        "discountedReward": 0.54951,
+        "discountedCost": 1.819065,
+        "discountedPulls": 1.819065,
+        "totalPulls": 3,
+        "runsSinceLastPull": 6,
+        "lastPulledAt": "2026-12-28T22:57:44.914Z"
+      },
+      "Q-auto-topic:composer-pet": {
+        "discountedReward": 0.020596,
+        "discountedCost": 0.659082,
+        "discountedPulls": 0.659082,
+        "totalPulls": 1,
+        "runsSinceLastPull": 5,
+        "lastPulledAt": "2026-12-29T07:39:39.869Z"
+      },
+      "Q-auto-topic:context-window": {
+        "discountedReward": 6.548931,
+        "discountedCost": 5.520565,
+        "discountedPulls": 5.520565,
+        "totalPulls": 10,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+      },
+      "Q-auto-topic:customization": {
+        "discountedReward": 0,
+        "discountedCost": 1.819065,
+        "discountedPulls": 1.819065,
+        "totalPulls": 3,
+        "runsSinceLastPull": 6,
+        "lastPulledAt": "2026-12-28T22:57:44.914Z"
+      },
+      "Q-auto-topic:dark-theme": {
+        "discountedReward": 0.625304,
+        "discountedCost": 1.819065,
+        "discountedPulls": 1.819065,
+        "totalPulls": 3,
+        "runsSinceLastPull": 6,
         "lastPulledAt": "2026-12-28T22:57:44.914Z"
       },
       "Q-auto-topic:gemini-cli-extension": {
-        "discountedReward": 83.995693,
-        "discountedCost": 7.000614,
-        "discountedPulls": 7.000614,
-        "totalPulls": 11,
+        "discountedReward": 112.276038,
+        "discountedCost": 9.440565,
+        "discountedPulls": 9.440565,
+        "totalPulls": 14,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:japanese": {
-        "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
-        "totalPulls": 3,
-        "runsSinceLastPull": 6,
-        "lastPulledAt": "2026-12-28T10:49:00.420Z"
+        "discountedReward": 2,
+        "discountedCost": 2.67354,
+        "discountedPulls": 2.67354,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:korean": {
         "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
-        "totalPulls": 3,
-        "runsSinceLastPull": 6,
-        "lastPulledAt": "2026-12-28T10:49:00.420Z"
+        "discountedCost": 2.67354,
+        "discountedPulls": 2.67354,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:launcher": {
         "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
-        "totalPulls": 3,
-        "runsSinceLastPull": 6,
-        "lastPulledAt": "2026-12-28T10:49:00.420Z"
+        "discountedCost": 2.67354,
+        "discountedPulls": 2.67354,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q-auto-topic:light-theme": {
-        "discountedReward": 4.903292,
-        "discountedCost": 6.462488,
-        "discountedPulls": 6.462488,
+        "discountedReward": 4.511029,
+        "discountedCost": 5.945489,
+        "discountedPulls": 5.945489,
         "totalPulls": 9,
-        "runsSinceLastPull": 3,
+        "runsSinceLastPull": 4,
         "lastPulledAt": "2026-12-29T20:27:36.131Z"
       },
       "Q-auto-topic:marketplace": {
-        "discountedReward": 0,
-        "discountedCost": 2.5392,
-        "discountedPulls": 2.5392,
-        "totalPulls": 3,
-        "runsSinceLastPull": 2,
-        "lastPulledAt": "2026-12-30T19:53:17.241Z"
-      },
-      "Q-auto-topic:mcp-app": {
-        "discountedReward": 44.415454,
-        "discountedCost": 9.613525,
-        "discountedPulls": 9.613525,
-        "totalPulls": 16,
-        "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
-      },
-      "Q-auto-topic:midudev": {
-        "discountedReward": 0,
-        "discountedCost": 0.778688,
-        "discountedPulls": 0.778688,
-        "totalPulls": 1,
-        "runsSinceLastPull": 3,
-        "lastPulledAt": "2026-12-29T20:27:36.131Z"
-      },
-      "Q-auto-topic:model-context-protocol": {
-        "discountedReward": 1.84,
-        "discountedCost": 4.175357,
-        "discountedPulls": 4.175357,
-        "totalPulls": 8,
-        "runsSinceLastPull": 1,
-        "lastPulledAt": "2026-12-31T07:19:01.340Z"
-      },
-      "Q-auto-topic:multilingual": {
-        "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
-        "totalPulls": 3,
-        "runsSinceLastPull": 6,
-        "lastPulledAt": "2026-12-28T10:49:00.420Z"
-      },
-      "Q-auto-topic:notion": {
-        "discountedReward": 0,
-        "discountedCost": 4.000614,
-        "discountedPulls": 4.000614,
-        "totalPulls": 8,
-        "runsSinceLastPull": 1,
-        "lastPulledAt": "2026-12-31T07:19:01.340Z"
-      },
-      "Q-auto-topic:pixel-art": {
         "discountedReward": 0,
         "discountedCost": 2.336064,
         "discountedPulls": 2.336064,
         "totalPulls": 3,
         "runsSinceLastPull": 3,
+        "lastPulledAt": "2026-12-30T19:53:17.241Z"
+      },
+      "Q-auto-topic:mcp-app": {
+        "discountedReward": 41.112218,
+        "discountedCost": 9.844443,
+        "discountedPulls": 9.844443,
+        "totalPulls": 17,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
+      },
+      "Q-auto-topic:midudev": {
+        "discountedReward": 0,
+        "discountedCost": 0.716393,
+        "discountedPulls": 0.716393,
+        "totalPulls": 1,
+        "runsSinceLastPull": 4,
+        "lastPulledAt": "2026-12-29T20:27:36.131Z"
+      },
+      "Q-auto-topic:model-context-protocol": {
+        "discountedReward": 1.6928,
+        "discountedCost": 3.841328,
+        "discountedPulls": 3.841328,
+        "totalPulls": 8,
+        "runsSinceLastPull": 2,
+        "lastPulledAt": "2026-12-31T07:19:01.340Z"
+      },
+      "Q-auto-topic:multilingual": {
+        "discountedReward": 0,
+        "discountedCost": 1.67354,
+        "discountedPulls": 1.67354,
+        "totalPulls": 3,
+        "runsSinceLastPull": 7,
+        "lastPulledAt": "2026-12-28T10:49:00.420Z"
+      },
+      "Q-auto-topic:notion": {
+        "discountedReward": 0,
+        "discountedCost": 3.680565,
+        "discountedPulls": 3.680565,
+        "totalPulls": 8,
+        "runsSinceLastPull": 2,
+        "lastPulledAt": "2026-12-31T07:19:01.340Z"
+      },
+      "Q-auto-topic:pixel-art": {
+        "discountedReward": 0,
+        "discountedCost": 2.149179,
+        "discountedPulls": 2.149179,
+        "totalPulls": 3,
+        "runsSinceLastPull": 4,
         "lastPulledAt": "2026-12-29T20:27:36.131Z"
       },
       "Q-auto-topic:statusline": {
-        "discountedReward": 0.231378,
-        "discountedCost": 4.435003,
-        "discountedPulls": 4.435003,
+        "discountedReward": 0.212868,
+        "discountedCost": 4.080203,
+        "discountedPulls": 4.080203,
         "totalPulls": 9,
-        "runsSinceLastPull": 1,
+        "runsSinceLastPull": 2,
         "lastPulledAt": "2026-12-31T07:19:01.340Z"
       },
       "Q-auto-topic:svg-wallpaper": {
-        "discountedReward": 1.67171,
-        "discountedCost": 2.341481,
-        "discountedPulls": 2.341481,
+        "discountedReward": 1.537973,
+        "discountedCost": 2.154163,
+        "discountedPulls": 2.154163,
         "totalPulls": 3,
-        "runsSinceLastPull": 2,
+        "runsSinceLastPull": 3,
         "lastPulledAt": "2026-12-30T19:53:17.241Z"
       },
       "Q-auto-topic:themes": {
-        "discountedReward": 0.679678,
-        "discountedCost": 1.977245,
-        "discountedPulls": 1.977245,
+        "discountedReward": 0.625304,
+        "discountedCost": 1.819065,
+        "discountedPulls": 1.819065,
         "totalPulls": 3,
-        "runsSinceLastPull": 5,
+        "runsSinceLastPull": 6,
         "lastPulledAt": "2026-12-28T22:57:44.914Z"
       },
       "Q-auto-topic:token-usage": {
-        "discountedReward": 1.02298,
-        "discountedCost": 4.080614,
-        "discountedPulls": 4.080614,
+        "discountedReward": 0.941142,
+        "discountedCost": 3.754165,
+        "discountedPulls": 3.754165,
         "totalPulls": 8,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q-auto-topic:translation": {
         "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
+        "discountedCost": 1.67354,
+        "discountedPulls": 1.67354,
         "totalPulls": 3,
-        "runsSinceLastPull": 6,
+        "runsSinceLastPull": 7,
         "lastPulledAt": "2026-12-28T10:49:00.420Z"
       },
       "Q-auto-topic:ui-theme": {
-        "discountedReward": 5.554057,
-        "discountedCost": 4.579644,
-        "discountedPulls": 4.579644,
+        "discountedReward": 5.109732,
+        "discountedCost": 4.213272,
+        "discountedPulls": 4.213272,
         "totalPulls": 6,
-        "runsSinceLastPull": 1,
+        "runsSinceLastPull": 2,
         "lastPulledAt": "2026-12-31T07:19:01.340Z"
       },
       "Q-auto-topic:ui-themes": {
-        "discountedReward": 1.503841,
-        "discountedCost": 1.495081,
-        "discountedPulls": 1.495081,
+        "discountedReward": 1.383534,
+        "discountedCost": 1.375475,
+        "discountedPulls": 1.375475,
         "totalPulls": 2,
-        "runsSinceLastPull": 3,
+        "runsSinceLastPull": 4,
         "lastPulledAt": "2026-12-29T20:27:36.131Z"
       },
       "Q-auto-topic:windows": {
         "discountedReward": 0,
-        "discountedCost": 4.080614,
-        "discountedPulls": 4.080614,
+        "discountedCost": 3.754165,
+        "discountedPulls": 3.754165,
         "totalPulls": 8,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q-auto-topic:wsl": {
         "discountedReward": 0,
-        "discountedCost": 4.080614,
-        "discountedPulls": 4.080614,
+        "discountedCost": 3.754165,
+        "discountedPulls": 3.754165,
         "totalPulls": 8,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q-auto-topic:zh-cn": {
-        "discountedReward": 1.061122,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
+        "discountedReward": 0.976232,
+        "discountedCost": 1.67354,
+        "discountedPulls": 1.67354,
         "totalPulls": 3,
-        "runsSinceLastPull": 6,
+        "runsSinceLastPull": 7,
         "lastPulledAt": "2026-12-28T10:49:00.420Z"
       },
       "Q-auto-topic:zh-tw": {
         "discountedReward": 0,
-        "discountedCost": 1.819065,
-        "discountedPulls": 1.819065,
+        "discountedCost": 1.67354,
+        "discountedPulls": 1.67354,
         "totalPulls": 3,
-        "runsSinceLastPull": 6,
+        "runsSinceLastPull": 7,
         "lastPulledAt": "2026-12-28T10:49:00.420Z"
       },
       "Q1-topic-plural": {
-        "discountedReward": 12.257107,
-        "discountedCost": 8.948342,
-        "discountedPulls": 8.948342,
+        "discountedReward": 11.276538,
+        "discountedCost": 8.232475,
+        "discountedPulls": 8.232475,
         "totalPulls": 15,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q1-topic-singular": {
-        "discountedReward": 261.432292,
-        "discountedCost": 24.685026,
-        "discountedPulls": 24.685026,
-        "totalPulls": 37,
+        "discountedReward": 256.359375,
+        "discountedCost": 28.710224,
+        "discountedPulls": 28.710224,
+        "totalPulls": 43,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-name-agy-prefix": {
-        "discountedReward": 0.06973,
-        "discountedCost": 3.715505,
-        "discountedPulls": 3.715505,
+        "discountedReward": 0.064152,
+        "discountedCost": 3.418265,
+        "discountedPulls": 3.418265,
         "totalPulls": 7,
-        "runsSinceLastPull": 0,
+        "runsSinceLastPull": 1,
         "lastPulledAt": "2026-12-31T20:12:09.927Z"
       },
       "Q2-name-plural": {
-        "discountedReward": 7.001069,
-        "discountedCost": 4.421425,
-        "discountedPulls": 4.421425,
-        "totalPulls": 9,
+        "discountedReward": 6.774317,
+        "discountedCost": 5.067711,
+        "discountedPulls": 5.067711,
+        "totalPulls": 10,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-name-singular": {
-        "discountedReward": 43.478898,
-        "discountedCost": 5.84116,
-        "discountedPulls": 5.84116,
-        "totalPulls": 13,
+        "discountedReward": 65.417253,
+        "discountedCost": 8.373867,
+        "discountedPulls": 8.373867,
+        "totalPulls": 16,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-readme-antigravity-mcp-plugins-dir": {
-        "discountedReward": 194.58244,
-        "discountedCost": 21.326601,
-        "discountedPulls": 21.326601,
-        "totalPulls": 32,
+        "discountedReward": 182.690845,
+        "discountedCost": 22.620473,
+        "discountedPulls": 22.620473,
+        "totalPulls": 35,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-readme-antigravity-mcp-rules": {
-        "discountedReward": 197.222085,
-        "discountedCost": 19.969742,
-        "discountedPulls": 19.969742,
-        "totalPulls": 29,
+        "discountedReward": 186.535985,
+        "discountedCost": 21.372163,
+        "discountedPulls": 21.372163,
+        "totalPulls": 32,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-readme-antigravity-sidecar": {
-        "discountedReward": 2.237234,
-        "discountedCost": 5.305426,
-        "discountedPulls": 5.305426,
-        "totalPulls": 13,
-        "runsSinceLastPull": 7,
-        "lastPulledAt": "2026-12-24T14:21:17.996Z"
+        "discountedReward": 25.058255,
+        "discountedCost": 5.880992,
+        "discountedPulls": 5.880992,
+        "totalPulls": 14,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-readme-plugin-json": {
-        "discountedReward": 181.004142,
-        "discountedCost": 23.381939,
-        "discountedPulls": 23.381939,
-        "totalPulls": 33,
+        "discountedReward": 181.532144,
+        "discountedCost": 26.511384,
+        "discountedPulls": 26.511384,
+        "totalPulls": 38,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-topic-antigravity-qualified": {
-        "discountedReward": 0.399663,
-        "discountedCost": 5.042759,
-        "discountedPulls": 5.042759,
-        "totalPulls": 12,
-        "runsSinceLastPull": 7,
-        "lastPulledAt": "2026-12-24T14:21:17.996Z"
+        "discountedReward": 13.576023,
+        "discountedCost": 5.639338,
+        "discountedPulls": 5.639338,
+        "totalPulls": 13,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       },
       "Q2-topic-google-antigravity-qualified": {
-        "discountedReward": 24.012247,
-        "discountedCost": 8.948342,
-        "discountedPulls": 8.948342,
-        "totalPulls": 15,
+        "discountedReward": 25.016267,
+        "discountedCost": 9.232475,
+        "discountedPulls": 9.232475,
+        "totalPulls": 16,
         "runsSinceLastPull": 0,
-        "lastPulledAt": "2026-12-31T20:12:09.927Z"
+        "lastPulledAt": "2027-01-01T07:37:25.607Z"
       }
     }
   },
@@ -2433,12 +2554,12 @@
     },
     "dark-theme": {
       "topic": "dark-theme",
-      "validCount": 22,
+      "validCount": 21,
       "negCount": 0,
-      "smoothedPrecision": 0.8148,
+      "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:dark-theme",
       "query": "topic:dark-theme archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "customization": {
       "topic": "customization",
@@ -2456,34 +2577,34 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:antigravity-themes",
       "query": "topic:antigravity-themes archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "light-theme": {
       "topic": "light-theme",
-      "validCount": 22,
+      "validCount": 21,
       "negCount": 0,
-      "smoothedPrecision": 0.8148,
+      "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:light-theme",
       "query": "topic:light-theme archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "animated-wallpaper": {
       "topic": "animated-wallpaper",
-      "validCount": 22,
+      "validCount": 21,
       "negCount": 0,
-      "smoothedPrecision": 0.8148,
+      "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:animated-wallpaper",
       "query": "topic:animated-wallpaper archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "color-scheme": {
       "topic": "color-scheme",
-      "validCount": 22,
+      "validCount": 21,
       "negCount": 0,
-      "smoothedPrecision": 0.8148,
+      "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:color-scheme",
       "query": "topic:color-scheme archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "ui-theme": {
       "topic": "ui-theme",
@@ -2501,7 +2622,7 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:antigravity-app",
       "query": "topic:antigravity-app archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "themes": {
       "topic": "themes",
@@ -2528,7 +2649,7 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:svg-wallpaper",
       "query": "topic:svg-wallpaper archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "antigravity-studio": {
       "topic": "antigravity-studio",
@@ -2537,7 +2658,7 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:antigravity-studio",
       "query": "topic:antigravity-studio archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "coding-assistant": {
       "topic": "coding-assistant",
@@ -2546,7 +2667,7 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:coding-assistant",
       "query": "topic:coding-assistant archived:false",
-      "discoveredAt": "2026-12-29T20:27:36.131Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "composer-pet": {
       "topic": "composer-pet",
@@ -2555,7 +2676,7 @@
       "smoothedPrecision": 0.8077,
       "queryId": "Q-auto-topic:composer-pet",
       "query": "topic:composer-pet archived:false",
-      "discoveredAt": "2026-12-31T20:12:09.927Z"
+      "discoveredAt": "2027-01-01T07:37:25.607Z"
     },
     "ui-themes": {
       "topic": "ui-themes",
@@ -2621,12 +2742,13 @@
         "README.md"
       ],
       "validLinkCount": 12,
-      "promotedAt": "2026-12-31T20:12:09.927Z"
+      "promotedAt": "2027-01-01T07:37:25.607Z"
     }
   },
   "saturatedMonorepos": {
     "aratkruglik/antigravity-sdlc": 30,
-    "mubeda/mstack": 30
+    "mubeda/mstack": 30,
+    "dreamthe2nd/antigravity-setup": 26
   },
-  "updatedAt": "2026-12-31T20:12:09.927Z"
+  "updatedAt": "2027-01-01T07:37:25.607Z"
 }
