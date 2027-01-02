@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Game Craft</title>
+  <rect width="256" height="256" rx="56" fill="#101929"/>
+  <path fill="#4384ed" d="m32 98 91 47v84l-84-44q-7-4-7-12z"/>
+  <path fill="#2c50ab" d="m133 145 91-47v75q0 8-7 12l-84 44z"/>
+  <path fill="#60e7ce" d="m34 87 88-46q6-3 12 0l88 46-94 49z"/>
+  <path fill="#101929" d="m83 83 16-8 20 10 19-10 17 9-19 10 19 10-17 9-19-10-20 10-16-9 19-10z" transform="translate(9 -6)"/>
+  <path fill="#b9e8ff" d="m50 137 17 9v17l-17-9zm34 18 18 9v17l-18-9z"/>
+  <path fill="#ffd16c" d="m155 169 15-8v17l-15 8zm26-28 17-9v18l-17 9z"/>
+</svg>

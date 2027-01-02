@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2.5"/>
+  <polygon points="64,26 96,46 64,98 32,46" fill="none" stroke="url(#prism)" stroke-width="5.5" stroke-linejoin="round"/>
+  <polyline points="32,46 64,62 96,46" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linejoin="round" stroke-opacity="0.9"/>
+  <line x1="64" y1="62" x2="64" y2="98" stroke="#A78BFA" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="70" y="74" width="38" height="24" rx="6" fill="#3178C6" stroke="#E0F2FE" stroke-width="1.5"/>
+  <text x="89" y="91" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">TS</text>
+</svg>

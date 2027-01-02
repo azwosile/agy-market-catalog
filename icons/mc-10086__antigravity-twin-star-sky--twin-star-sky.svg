@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 128 128" role="img" aria-label="双星之间 · 蓝发异瞳猫猫">
+  <defs>
+    <clipPath id="tile"><rect x="2" y="2" width="124" height="124" rx="30"/></clipPath>
+    <linearGradient id="rim" x2=".77" y2="1">
+      <stop stop-color="#a9f7ff"/><stop offset=".46" stop-color="#6d8fff"/>
+      <stop offset=".79" stop-color="#b792ff"/><stop offset="1" stop-color="#ffd1db"/>
+    </linearGradient>
+    <radialGradient id="night" cx=".7" cy="1" r="1">
+      <stop stop-color="#9166eb"/><stop offset=".6" stop-color="#303994"/><stop offset="1" stop-color="#111c53"/>
+    </radialGradient>
+    <linearGradient id="blue" x1=".4" x2=".57" y2="1">
+      <stop stop-color="#98edff"/><stop offset=".42" stop-color="#588dff"/>
+      <stop offset=".78" stop-color="#5866da"/><stop offset="1" stop-color="#b093ff"/>
+    </linearGradient>
+    <linearGradient id="fringe" x1=".38" x2=".54" y2="1">
+      <stop stop-color="#4f74ed"/><stop offset=".35" stop-color="#78c9ff"/>
+      <stop offset=".64" stop-color="#7da6ff"/><stop offset="1" stop-color="#b48efc"/>
+    </linearGradient>
+    <linearGradient id="flow" x1=".38" x2=".52" y2="1">
+      <stop stop-color="#363499"/><stop offset=".28" stop-color="#427be2"/>
+      <stop offset=".54" stop-color="#6bd4fe"/><stop offset=".8" stop-color="#b5a1ff"/>
+      <stop offset="1" stop-color="#ffb1d8"/>
+    </linearGradient>
+    <linearGradient id="rose" x2=".3" y2="1">
+      <stop stop-color="#ff99b8"/><stop offset="1" stop-color="#ffdfdf"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".5" cy=".7" r=".59">
+      <stop stop-color="#fff6e8"/><stop offset=".66" stop-color="#ffe9dd"/><stop offset="1" stop-color="#ffbbb9"/>
+    </radialGradient>
+    <linearGradient id="berry" x2="0" y2="1">
+      <stop stop-color="#48206d"/><stop offset=".6" stop-color="#da4094"/><stop offset="1" stop-color="#ff9baa"/>
+    </linearGradient>
+    <linearGradient id="honey" x2="0" y2="1">
+      <stop stop-color="#732e47"/><stop offset=".59" stop-color="#fe8827"/><stop offset="1" stop-color="#ffe46a"/>
+    </linearGradient>
+    <linearGradient id="gem" x1=".18" y1=".88" x2=".79" y2=".1">
+      <stop stop-color="#6ef2ff"/><stop offset=".5" stop-color="#f8fcff"/><stop offset="1" stop-color="#ffd670"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#night)" d="M0 0H128V128H0Z"/>
+    <circle cx="41" cy="16" r="1.7" fill="#b2e4ff"/>
+    <circle cx="86" cy="20" r="1.4" fill="#ffc9ee"/>
+    <g transform="rotate(-5 64 72)" stroke="#202058" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Loose hair behind the cheeks. -->
+      <path fill="url(#flow)" d="M24 52C9 77 27 88 6 104Q13 106 21 102Q16 114 2 114Q11 132 44 123L64 119L91 128Q117 133 130 107Q116 113 110 103Q119 105 122 97C103 95 119 69 102 50Z"/>
+      <path fill="#3948ad" stroke="none" d="M24 76Q30 100 21 115Q32 112 39 105L31 124L90 127Q102 118 100 99Q106 111 116 112Q102 102 106 68Z"/>
+      <path fill="#233374" d="M22 136Q25 116 54 111L64 107L84 112Q104 116 110 136Z"/>
+      <path fill="#fff2e6" d="M44 111L64 121L51 125L39 116ZM84 111L64 121L77 125L89 116Z"/>
+      <path fill="url(#gem)" stroke-width="1.7" d="M64 114L67 118L71 120L67 122L64 126L61 122L57 120L61 118Z"/>
+      <!-- Ears, soft triangular tufts, and the curved forelock. -->
+      <path fill="url(#blue)" d="M20 58Q14 46 20 17Q21 12 26 15Q40 22 50 34L34 55ZM108 58Q114 46 108 17Q107 12 102 15Q88 22 78 34L94 55Z"/>
+      <path fill="url(#rose)" stroke="none" d="M24 48Q21 37 24 20L44 37ZM104 48Q107 37 104 20L84 37Z"/>
+      <path fill="#fff2f6" stroke="none" d="M23 49L22 35L28 39L27 32L39 39ZM105 49L106 35L100 39L101 32L89 39Z"/>
+      <path fill="url(#blue)" stroke-width="1.9" d="M62 34C43 19 64 -1 77 11Q82 16 76 20C78 9 58 12 64 29L68 34Z"/>
+      <path fill="none" stroke="#c9f6ff" stroke-width="1.7" d="M58 24C55 15 63 8 71 10"/>
+      <!-- The buns sit outside the fringe so their silhouette survives at 32 px. -->
+      <path fill="url(#blue)" d="M30 42C18 36 4 46 8 59C5 74 26 76 35 66ZM98 42C110 36 124 46 120 59C123 74 102 76 93 66Z"/>
+      <path fill="#424ab9" stroke="none" d="M11 58Q20 47 28 49Q17 54 14 65Q21 59 26 60L23 70Q10 70 11 58M117 58Q108 47 100 49Q111 54 114 65Q107 59 102 60L105 70Q118 70 117 58"/>
+      <path fill="none" stroke="#a1e2ff" stroke-width="2" d="M11 53Q13 46 20 45M117 53Q115 46 108 45"/>
+      <path fill="url(#blue)" d="M21 72C17 47 38 24 62 29C85 23 111 43 107 76L98 95L29 96Z"/>
+      <path fill="url(#face)" d="M25 71C22 53 39 42 64 42S106 55 103 76C108 100 87 113 64 114C40 113 19 100 25 71Z"/>
+      <path fill="#ef838d" opacity=".39" stroke="none" d="M27 77L30 54L57 41L87 44L102 57L101 75Q90 68 84 59Q77 66 67 67Q66 70 66 74Q53 72 49 62Q42 70 27 77"/>
+      <!-- Two different irises with large highlights and a shared lash shape. -->
+      <g stroke="none">
+        <ellipse fill="#fffaff" cx="44" cy="80" rx="14.1" ry="12.6"/>
+        <ellipse fill="#fffaff" cx="84" cy="80" rx="14.1" ry="12.6"/>
+        <ellipse fill="url(#berry)" cx="44" cy="80" rx="10.25" ry="12.35" stroke="#50205d" stroke-width="1.4"/>
+        <ellipse fill="url(#honey)" cx="84" cy="80" rx="10.25" ry="12.35" stroke="#733041" stroke-width="1.4"/>
+        <ellipse fill="#451651" cx="44" cy="78.7" rx="5.3" ry="8.6"/>
+        <ellipse fill="#622137" cx="84" cy="78.7" rx="5.3" ry="8.6"/>
+        <path fill="#321638" d="M30 84Q30 81 30 79L26 76L31 76Q28 74 27 69L33 71C39 63 53 63 57 76C49 67 34 67 30 84ZM98 84Q98 81 98 79L102 76L97 76Q100 74 101 69L95 71C89 63 75 63 71 76C79 67 94 67 98 84Z"/>
+        <path fill="#ffc3cf" d="M36.8 84Q41 90 47.5 88Q40.5 94.5 36.8 84"/>
+        <path fill="#fff6a8" d="M76.8 84Q81 90 87.5 88Q80.5 94.5 76.8 84"/>
+        <g fill="white">
+          <circle cx="40.5" cy="74.6" r="3.45"/><circle cx="80.5" cy="74.6" r="3.45"/>
+          <path d="M49 81.8Q49.6 85 52.5 85.5Q49.6 86 49 89.2Q48.4 86 45.5 85.5Q48.4 85 49 81.8M89 81.8Q89.6 85 92.5 85.5Q89.6 86 89 89.2Q88.4 86 85.5 85.5Q88.4 85 89 81.8"/>
+        </g>
+        <path fill="#ff98a1" opacity=".8" d="M28 92Q34 90 41 94Q41 97 31 96ZM100 92Q94 90 87 94Q87 97 97 96Z"/>
+      </g>
+      <path fill="#932d56" stroke="#581d40" stroke-width="1.7" d="M56 95Q64 97 72 95C71 108 58 108 56 95Z"/>
+      <path fill="#ff899d" stroke="none" d="M59 101Q64 98 69 101Q64 108 59 101"/>
+      <path fill="#fff" stroke="none" d="M65 96.6L70.5 96L68 100Z"/>
+      <!-- Hair frames the eyes and sweeps towards the star clip. -->
+      <path fill="url(#fringe)" stroke-width="2.1" d="M64 30C43 24 21 43 20 69C18 83 24 95 37 99Q25 87 31 68Q43 65 49 54Q51 66 65 70Q64 65 65 62Q78 59 83 50Q84 62 97 68Q103 87 91 99C105 95 111 81 108 65C105 43 86 24 64 30Z"/>
+      <path fill="#6775dc" stroke="none" d="M62 31Q50 37 49 54Q45 41 62 31M66 31Q76 46 65 62Q69 45 66 31M83 50Q79 46 76 39Q83 44 83 50M32 68Q31 59 38 49Q27 61 27 76Q23 73 23 69Q20 85 33 96Q25 85 32 68"/>
+      <path fill="#bcf1ff" stroke="none" opacity=".95" d="M26 53Q37 33 56 32Q45 35 39 42L35 43L34 46ZM54 45Q55 39 61 35L58 43ZM69 34Q77 34 83 39L82 42Z"/>
+      <path fill="#ffa8ec" stroke="none" d="M29 64Q35 59 40 56Q37 61 29 64"/>
+      <path fill="#9ce6ff" stroke="none" d="M97 62Q107 79 96 94Q103 85 97 62"/>
+      <path fill="url(#gem)" stroke="#363077" stroke-width="2.2" d="M96 36Q99 48 111 51Q99 54 96 67Q93 54 81 51Q93 48 96 36Z"/>
+      <path fill="#ffb566" stroke="none" d="M96 40L96 51L85 51Q93 49 96 40"/>
+      <path fill="#ff87b6" stroke="none" d="M96 51L107 51Q99 53 96 62Z"/>
+    </g>
+    <path stroke="#232154" stroke-width="1.2" stroke-linejoin="round" fill="#ffde89" d="M15 75Q16.5 83.5 25 85Q16.5 86.5 15 95Q13.5 86.5 5 85Q13.5 83.5 15 75Z"/>
+    <path stroke="#232154" stroke-width="1.2" stroke-linejoin="round" fill="#88eeff" d="M113 22Q114 29 121 30Q114 31 113 38Q112 31 105 30Q112 29 113 22Z"/>
+  </g>
+  <rect x="2" y="2" width="124" height="124" rx="30" fill="none" stroke="url(#rim)" stroke-width="2.6"/>
+</svg>

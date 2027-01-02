@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" shape-rendering="crispEdges">
+  <rect width="64" height="64" rx="10" fill="#0A1024"/>
+  <!-- Film sprocket holes top & bottom -->
+  <g fill="#233864">
+    <rect x="6" y="4" width="6" height="4"/>
+    <rect x="18" y="4" width="6" height="4"/>
+    <rect x="30" y="4" width="6" height="4"/>
+    <rect x="42" y="4" width="6" height="4"/>
+    <rect x="52" y="4" width="6" height="4"/>
+    <rect x="6" y="56" width="6" height="4"/>
+    <rect x="18" y="56" width="6" height="4"/>
+    <rect x="30" y="56" width="6" height="4"/>
+    <rect x="42" y="56" width="6" height="4"/>
+    <rect x="52" y="56" width="6" height="4"/>
+  </g>
+  <!-- Night sky viewport -->
+  <rect x="6" y="12" width="52" height="40" fill="#101B38"/>
+  <!-- Pixel stars -->
+  <rect x="12" y="18" width="2" height="2" fill="#DCE8FF"/>
+  <rect x="24" y="16" width="2" height="2" fill="#FFD685"/>
+  <rect x="16" y="28" width="2" height="2" fill="#DCE8FF"/>
+  <!-- Pixel crescent moon -->
+  <rect x="40" y="16" width="8" height="2" fill="#F5F8FF"/>
+  <rect x="38" y="18" width="6" height="2" fill="#F5F8FF"/>
+  <rect x="36" y="20" width="6" height="8" fill="#F5F8FF"/>
+  <rect x="38" y="28" width="6" height="2" fill="#F5F8FF"/>
+  <rect x="40" y="30" width="8" height="2" fill="#F5F8FF"/>
+  <!-- Shooting star streak -->
+  <rect x="18" y="22" width="4" height="2" fill="#FFB86C"/>
+  <rect x="22" y="24" width="4" height="2" fill="#FFD685"/>
+  <rect x="26" y="26" width="4" height="2" fill="#FFF7DC"/>
+  <!-- Golden sea reflection & horizon -->
+  <rect x="6" y="40" width="52" height="12" fill="#18284E"/>
+  <rect x="36" y="42" width="12" height="2" fill="#FFD685"/>
+  <rect x="38" y="46" width="8" height="2" fill="#FFB86C"/>
+  <!-- Iconic crimson accent spark -->
+  <rect x="20" y="38" width="4" height="2" fill="#F03E55"/>
+</svg>

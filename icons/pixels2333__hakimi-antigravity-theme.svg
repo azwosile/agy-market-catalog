@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Deep cosmic midnight-indigo medallion for crisp contrast on Dark AND Light cards -->
+    <radialGradient id="cosmosBg" cx="50%" cy="38%" r="64%">
+      <stop offset="0%" stop-color="#2e2761"/>
+      <stop offset="52%" stop-color="#231e49"/>
+      <stop offset="100%" stop-color="#100f1e"/>
+    </radialGradient>
+
+    <!-- Hakimi periwinkle-to-indigo cat ear outer fur (Swatches 1-3) -->
+    <linearGradient id="earFurL" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#a8a5f2"/>
+      <stop offset="48%" stop-color="#968ee4"/>
+      <stop offset="100%" stop-color="#47427c"/>
+    </linearGradient>
+    <linearGradient id="earFurR" x1="85%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#a8a5f2"/>
+      <stop offset="48%" stop-color="#968ee4"/>
+      <stop offset="100%" stop-color="#47427c"/>
+    </linearGradient>
+
+    <!-- Soft dusty rose-pink inner cat ears -->
+    <linearGradient id="innerEar" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fad0e2"/>
+      <stop offset="60%" stop-color="#f49cc4"/>
+      <stop offset="100%" stop-color="#c06f96"/>
+    </linearGradient>
+
+    <!-- Iridescent periwinkle-lilac-gold medallion outer rim -->
+    <linearGradient id="iridRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8c4ff"/>
+      <stop offset="32%" stop-color="#968ee4"/>
+      <stop offset="65%" stop-color="#e2c8ef"/>
+      <stop offset="100%" stop-color="#ebd08a"/>
+    </linearGradient>
+
+    <!-- Champagne gold bevels & star rims (Swatch 6) -->
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff2cb"/>
+      <stop offset="46%" stop-color="#ebd08a"/>
+      <stop offset="100%" stop-color="#c89548"/>
+    </linearGradient>
+
+    <!-- 4-Quadrant Iridescent Gemini Crystal Star Facets -->
+    <linearGradient id="facetTL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74d4e6"/>
+      <stop offset="45%" stop-color="#79c4ff"/>
+      <stop offset="100%" stop-color="#968ee4"/>
+    </linearGradient>
+    <linearGradient id="facetTR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f3ebf6"/>
+      <stop offset="100%" stop-color="#e2c8ef"/>
+    </linearGradient>
+    <linearGradient id="facetBL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#968ee4"/>
+      <stop offset="100%" stop-color="#856ac7"/>
+    </linearGradient>
+    <linearGradient id="facetBR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e59ef0"/>
+      <stop offset="52%" stop-color="#c698ff"/>
+      <stop offset="100%" stop-color="#856ac7"/>
+    </linearGradient>
+
+    <!-- Interior luminous starlight halos -->
+    <radialGradient id="starAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#968ee4" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#856ac7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#856ac7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f47ba2" stop-opacity="0.64"/>
+      <stop offset="55%" stop-color="#f47ba0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f47ba0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e9be7a" stop-opacity="0.64"/>
+      <stop offset="55%" stop-color="#deb57f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#deb57f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbitStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#79c4ff" stop-opacity="0.18"/>
+      <stop offset="35%" stop-color="#ebd08a" stop-opacity="0.76"/>
+      <stop offset="70%" stop-color="#e2c8ef" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#79c4ff" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ahogeGrad" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#968ee4"/>
+      <stop offset="65%" stop-color="#c3bef8"/>
+      <stop offset="100%" stop-color="#f3ebf6"/>
+    </linearGradient>
+    <clipPath id="medallionClip">
+      <circle cx="128" cy="141" r="71.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Crisp midnight-indigo silhouette backing so emblem pops cleanly on light/white UI cards -->
+  <g id="contrast-backing">
+    <path d="M 96 73 C 82 51 63 36 46 31 C 42 51 45 83 58 115 Z"
+          fill="#100f1e" stroke="#100f1e" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M 160 73 C 174 51 193 36 210 31 C 214 51 211 83 198 115 Z"
+          fill="#100f1e" stroke="#100f1e" stroke-width="6.5" stroke-linejoin="round"/>
+    <circle cx="128" cy="141" r="79.5" fill="#100f1e"/>
+  </g>
+
+  <!-- Hakimi Stylized Cat Ears + Crown Ahoge -->
+  <g id="cat-ears">
+    <!-- Left cat ear -->
+    <path d="M 95 73 C 82 51 64 37 47 32 C 44 52 47 82 59 113 Z"
+          fill="url(#earFurL)" stroke="url(#iridRim)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 88 78 C 77 61 64 48 54 43 C 53 58 56 80 64 100
+             C 69 93 74 91 78 93 C 80 86 84 82 88 78 Z"
+          fill="url(#innerEar)"/>
+    <path d="M 62 101 C 67 93 73 88 81 88 C 76 93 74 98 76 102 C 80 96 84 92 90 90"
+          fill="none" stroke="#f3ebf6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+
+    <!-- Right cat ear -->
+    <path d="M 161 73 C 174 51 192 37 209 32 C 212 52 209 82 197 113 Z"
+          fill="url(#earFurR)" stroke="url(#iridRim)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 168 78 C 179 61 192 48 202 43 C 203 58 200 80 192 100
+             C 187 93 182 91 178 93 C 176 86 172 82 168 78 Z"
+          fill="url(#innerEar)"/>
+    <path d="M 194 101 C 189 93 183 88 175 88 C 180 93 182 98 180 102 C 176 96 172 92 166 90"
+          fill="none" stroke="#f3ebf6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+
+    <!-- Signature subtle Hakimi crown ahoge curl -->
+    <path d="M 124 65 C 118 49 124 35 138 31 C 131 40 130 52 134 65 Z"
+          fill="url(#ahogeGrad)" stroke="#100f1e" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main Celestial Medallion Seal -->
+  <g id="medallion">
+    <circle cx="128" cy="141" r="76" fill="url(#cosmosBg)" stroke="url(#iridRim)" stroke-width="3.4"/>
+    <circle cx="128" cy="141" r="66.5" fill="none" stroke="url(#goldRim)" stroke-width="1.25" stroke-opacity="0.74"/>
+
+    <g clip-path="url(#medallionClip)">
+      <ellipse cx="128" cy="141" rx="68" ry="24" transform="rotate(-22 128 141)"
+               fill="none" stroke="url(#orbitStroke)" stroke-width="1.6"/>
+      <ellipse cx="128" cy="141" rx="58" ry="18" transform="rotate(-22 128 141)"
+               fill="none" stroke="#e2c8ef" stroke-width="0.9" stroke-opacity="0.36" stroke-dasharray="3 5"/>
+      <circle cx="128" cy="141" r="56" fill="url(#starAura)"/>
+      <circle cx="96" cy="93" r="1.4" fill="#f3ebf6" opacity="0.72"/>
+      <circle cx="158" cy="95" r="1.2" fill="#79c4ff" opacity="0.68"/>
+      <circle cx="102" cy="189" r="1.2" fill="#f49cc4" opacity="0.68"/>
+      <circle cx="154" cy="189" r="1.2" fill="#deb57f" opacity="0.68"/>
+    </g>
+
+    <!-- Cardinal micro-beads on inner gold compass ring -->
+    <circle cx="128" cy="74.5" r="2.1" fill="#ebd08a"/>
+    <circle cx="128" cy="207.5" r="2.1" fill="#ebd08a"/>
+    <circle cx="61.5" cy="141" r="1.9" fill="#f49cc4"/>
+    <circle cx="194.5" cy="141" r="1.9" fill="#deb57f"/>
+  </g>
+
+  <!-- Signature Heterochromia Starlight Sparks (Left Rose-Pink, Right Amber-Gold) -->
+  <g id="heterochromia-sparks">
+    <g transform="translate(80, 143)">
+      <circle cx="0" cy="0" r="16" fill="url(#pinkGlow)"/>
+      <path d="M 0 -12.00 Q 1.33 -1.68 9.50 0 Q 1.33 1.68 0 12.00 Q -1.33 1.68 -9.50 0 Q -1.33 -1.68 0 -12.00 Z" fill="#f47ba0" stroke="#ffd8eb" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="2.1" fill="#fff4fa"/>
+      <circle cx="-10" cy="-12" r="1.5" fill="#f49cc4" opacity="0.88"/>
+    </g>
+    <g transform="translate(176, 143)">
+      <circle cx="0" cy="0" r="16" fill="url(#goldGlow)"/>
+      <path d="M 0 -12.00 Q 1.33 -1.68 9.50 0 Q 1.33 1.68 0 12.00 Q -1.33 1.68 -9.50 0 Q -1.33 -1.68 0 -12.00 Z" fill="#e9be7a" stroke="#fff3ce" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="2.1" fill="#fffdf2"/>
+      <circle cx="10" cy="-12" r="1.5" fill="#deb57f" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- Hero Faceted 4-Point Iridescent Gemini Crystal Star Centerpiece -->
+  <g id="hero-gemini-star" transform="translate(128, 141)">
+    <path d="M 0 0 L -35.50 0 Q -4.97 -6.37 0 -45.50 Z" fill="url(#facetTL)"/>
+<path d="M 0 0 L 0 -45.50 Q 4.97 -6.37 35.50 0 Z" fill="url(#facetTR)"/>
+<path d="M 0 0 L 0 45.50 Q -4.97 6.37 -35.50 0 Z" fill="url(#facetBL)"/>
+<path d="M 0 0 L 35.50 0 Q 4.97 6.37 0 45.50 Z" fill="url(#facetBR)"/>
+<path d="M 0 -41.86 L 0 41.86 M -32.66 0 L 32.66 0" stroke="#ffffff" stroke-width="1.03" stroke-opacity="0.68" stroke-linecap="round"/>
+<path d="M 0 -45.50 Q 4.97 -6.37 35.50 0 Q 4.97 6.37 0 45.50 Q -4.97 6.37 -35.50 0 Q -4.97 -6.37 0 -45.50 Z" fill="none" stroke="url(#goldRim)" stroke-width="2.45" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="3.20" fill="#ffffff" fill-opacity="0.90"/>
+  </g>
+
+  <!-- Hakimi's Signature Twin Tilted Gemini Hairpin Clips on Right Ear Base -->
+  <g id="hairpin-clips">
+    <g transform="translate(182, 81) rotate(14)">
+      <path d="M 0 -16.50 Q 1.88 -2.48 12.50 0 Q 1.88 2.48 0 16.50 Q -1.88 2.48 -12.50 0 Q -1.88 -2.48 0 -16.50 Z" fill="#100f1e" stroke="#100f1e" stroke-width="3.20" stroke-linejoin="round"/>
+<path d="M 0 0 L -12.50 0 Q -1.88 -2.48 0 -16.50 Z" fill="url(#facetTL)"/>
+<path d="M 0 0 L 0 -16.50 Q 1.88 -2.48 12.50 0 Z" fill="url(#facetTR)"/>
+<path d="M 0 0 L 0 16.50 Q -1.88 2.48 -12.50 0 Z" fill="url(#facetBL)"/>
+<path d="M 0 0 L 12.50 0 Q 1.88 2.48 0 16.50 Z" fill="url(#facetBR)"/>
+<path d="M 0 -15.18 L 0 15.18 M -11.50 0 L 11.50 0" stroke="#ffffff" stroke-width="0.63" stroke-opacity="0.65" stroke-linecap="round"/>
+<path d="M 0 -16.50 Q 1.88 -2.48 12.50 0 Q 1.88 2.48 0 16.50 Q -1.88 2.48 -12.50 0 Q -1.88 -2.48 0 -16.50 Z" fill="none" stroke="url(#goldRim)" stroke-width="1.50" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="1.50" fill="#ffffff" fill-opacity="0.90"/>
+    </g>
+    <g transform="translate(164, 69) rotate(-10)">
+      <path d="M 0 -9.20 Q 1.15 -1.47 7.20 0 Q 1.15 1.47 0 9.20 Q -1.15 1.47 -7.20 0 Q -1.15 -1.47 0 -9.20 Z" fill="#100f1e" stroke="#100f1e" stroke-width="2.60" stroke-linejoin="round"/>
+<path d="M 0 0 L -7.20 0 Q -1.15 -1.47 0 -9.20 Z" fill="url(#facetTL)"/>
+<path d="M 0 0 L 0 -9.20 Q 1.15 -1.47 7.20 0 Z" fill="url(#facetTR)"/>
+<path d="M 0 0 L 0 9.20 Q -1.15 1.47 -7.20 0 Z" fill="url(#facetBL)"/>
+<path d="M 0 0 L 7.20 0 Q 1.15 1.47 0 9.20 Z" fill="url(#facetBR)"/>
+<path d="M 0 -8.46 L 0 8.46 M -6.62 0 L 6.62 0" stroke="#ffffff" stroke-width="0.50" stroke-opacity="0.58" stroke-linecap="round"/>
+<path d="M 0 -9.20 Q 1.15 -1.47 7.20 0 Q 1.15 1.47 0 9.20 Q -1.15 1.47 -7.20 0 Q -1.15 -1.47 0 -9.20 Z" fill="none" stroke="url(#goldRim)" stroke-width="1.15" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="0.95" fill="#ffffff" fill-opacity="0.90"/>
+    </g>
+  </g>
+
+  <!-- Bottom Champagne-Gold Pendant Jewel Anchoring the Crest -->
+  <g id="bottom-pendant" transform="translate(128, 217)">
+    <path d="M 0 -7 L 5.5 0 L 0 7.2 L -5.5 0 Z" fill="url(#goldRim)" stroke="#100f1e" stroke-width="1.5"/>
+    <path d="M 0 -3.5 L 2.5 0 L 0 3.5 L -2.5 0 Z" fill="#fff8e2"/>
+  </g>
+</svg>

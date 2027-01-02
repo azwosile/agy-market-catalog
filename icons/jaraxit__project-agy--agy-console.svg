@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#07100c" stroke="#22f58a" stroke-width="5"/>
+  <!-- 3x2 mini swarm panes grid -->
+  <rect x="24" y="28" width="23" height="32" rx="4" fill="#0c1b14" stroke="#22f58a" stroke-width="2.5"/>
+  <rect x="52.5" y="28" width="23" height="32" rx="4" fill="#0c1b14" stroke="#38e8ff" stroke-width="2.5"/>
+  <rect x="81" y="28" width="23" height="32" rx="4" fill="#0c1b14" stroke="#22f58a" stroke-width="2.5"/>
+  <rect x="24" y="68" width="23" height="32" rx="4" fill="#0c1b14" stroke="#ff5c72" stroke-width="2.5"/>
+  <rect x="52.5" y="68" width="23" height="32" rx="4" fill="#0c1b14" stroke="#22f58a" stroke-width="2.5"/>
+  <rect x="81" y="68" width="23" height="32" rx="4" fill="#0c1b14" stroke="#ffb84d" stroke-width="2.5"/>
+  <!-- code lines -->
+  <path d="M29 38h13M29 45h9M29 52h12" stroke="#22f58a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M57.5 38h10M57.5 45h13M57.5 52h7" stroke="#38e8ff" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M86 38h12M86 45h8M86 52h13" stroke="#22f58a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M29 78h11M29 85h13M29 92h8" stroke="#ff5c72" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M57.5 78h13M57.5 85h10M57.5 92h12" stroke="#22f58a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M86 78h9M86 85h13M86 92h11" stroke="#ffb84d" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="uc-bg" x1="14" y1="12" x2="114" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171926"/>
+      <stop offset="100%" stop-color="#0D0E14"/>
+    </linearGradient>
+    <linearGradient id="uc-ring" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A88FF"/>
+      <stop offset="50%" stop-color="#6B7BFF"/>
+      <stop offset="100%" stop-color="#38D4C2"/>
+    </linearGradient>
+    <linearGradient id="uc-funnel-top" x1="28" y1="30" x2="100" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A88FF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#5B6BF0" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="uc-funnel-core" x1="64" y1="54" x2="64" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4CC9F0" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#38D4C2" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge matching RayLens / Obsidian Prism aesthetic -->
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#uc-bg)" stroke="url(#uc-ring)" stroke-width="2.75"/>
+
+  <!-- Incoming noisy log bars (culled at the frustum plane) -->
+  <line x1="30" y1="31" x2="98" y2="31" stroke="#9A88FF" stroke-opacity="0.38" stroke-width="3" stroke-linecap="round"/>
+  <line x1="35" y1="39" x2="93" y2="39" stroke="#7E86FF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Culling frustum trapezoid -->
+  <polygon points="30,47 98,47 75,74 53,74" fill="url(#uc-funnel-top)" stroke="#DCE1FF" stroke-opacity="0.7" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Frustum plane cut line -->
+  <line x1="26" y1="60" x2="102" y2="60" stroke="#5CF2DF" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+  <!-- Compacted high-signal output diamond -->
+  <polygon points="64,74 75,85 64,97 53,85" fill="url(#uc-funnel-core)" stroke="#C8FFF6" stroke-opacity="0.85" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="64" cy="85.5" r="3.4" fill="#FFFFFF"/>
+</svg>
