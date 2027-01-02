@@ -1,0 +1,6 @@
+url: https://github.com/Smilucifer/agy-prime-memory
+pluginRoot: .
+category: writing-knowledge
+description:
+  zh: "面向 Antigravity 的 L0–L3 分层长期记忆插件：内置 SQLite WAL + FTS5 与本地/远程向量混合检索、首启零命令自动补装、跨会话中文 Trigram 检索、AI 角色人设与 8 面板 MCP App 工作台。"
+  en: "L0-L3 tiered long-term memory plugin for Antigravity with SQLite WAL + FTS5 + local/remote vector hybrid recall, zero-command auto-bootstrap, cross-session search, AI persona cards, and an 8-tab MCP App workbench."
