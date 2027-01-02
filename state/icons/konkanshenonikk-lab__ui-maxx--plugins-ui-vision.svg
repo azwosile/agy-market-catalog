@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="UI Vision">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121826"/>
+      <stop offset="1" stop-color="#070A12"/>
+    </linearGradient>
+    <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B8DF7"/><stop offset="1" stop-color="#585CE0"/></linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67E4F6"/><stop offset="1" stop-color="#1FBAD4"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBBE55"/><stop offset="1" stop-color="#DA8B06"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDA1AE"/><stop offset="1" stop-color="#E6556C"/></linearGradient>
+  </defs>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#bg)" stroke="#1F2937" stroke-width="6"/>
+  <rect x="102" y="102" width="142" height="142" rx="32" fill="url(#g0)"/>
+  <rect x="268" y="102" width="142" height="142" rx="32" fill="url(#g1)"/>
+  <rect x="102" y="268" width="142" height="142" rx="32" fill="url(#g2)"/>
+  <rect x="268" y="268" width="142" height="142" rx="32" fill="url(#g3)"/>
+</svg>

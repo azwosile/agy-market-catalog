@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Academic Journal PPT Skills logo">
+  <!-- Safe ~12% margin around a crisp deep petrol-teal rounded canvas -->
+  <rect x="28" y="28" width="200" height="200" rx="28" fill="#0B4D66"/>
+  <!-- Gold kicker rule -->
+  <rect x="56" y="64" width="44" height="8" rx="2" fill="#B88A58"/>
+  <!-- Minimalist slide header rule -->
+  <line x1="56" y1="88" x2="200" y2="88" stroke="#A9C8D4" stroke-width="4" stroke-linecap="round"/>
+  <!-- Booktabs three-line table icon (left) -->
+  <line x1="56" y1="118" x2="112" y2="118" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <line x1="56" y1="138" x2="112" y2="138" stroke="#A9C8D4" stroke-width="3" stroke-linecap="round"/>
+  <line x1="56" y1="158" x2="112" y2="158" stroke="#A9C8D4" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="56" y1="178" x2="112" y2="178" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Journal line chart icon (right) -->
+  <polyline points="128,176 150,152 172,160 198,118" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="176" r="5" fill="#B88A58"/>
+  <circle cx="150" cy="152" r="5" fill="#FFFFFF"/>
+  <circle cx="172" cy="160" r="5" fill="#FFFFFF"/>
+  <circle cx="198" cy="118" r="6" fill="#B88A58"/>
+  <!-- Baseline -->
+  <line x1="126" y1="186" x2="202" y2="186" stroke="#A9C8D4" stroke-width="3" stroke-linecap="round"/>
+</svg>
