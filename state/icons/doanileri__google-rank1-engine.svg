@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Google Rank #1 Engine Logo">
+  <!-- ~10% outer safe margin (13px inset on 128x128) with high-contrast border for light and dark themes -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="#0B1220" stroke="#38BDF8" stroke-width="3.5" />
+  <!-- Subtle AI citation orbit arc -->
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#1E293B" stroke-width="4" />
+  <path d="M 33 46 A 36 36 0 0 1 95 46" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+  <!-- Ascending rank podium pillars -->
+  <rect x="31" y="74" width="14" height="24" rx="4" fill="#334155" stroke="#94A3B8" stroke-width="1.5" />
+  <rect x="83" y="64" width="14" height="34" rx="4" fill="#0284C7" stroke="#7DD3FC" stroke-width="1.5" />
+  <rect x="55" y="46" width="18" height="52" rx="5" fill="#10B981" stroke="#A7F3D0" stroke-width="1.5" />
+  <!-- #1 apex chevron and search-signal spark -->
+  <path d="M 52 38 L 64 25 L 76 38" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="25" r="4.5" fill="#FBBF24" stroke="#F8FAFC" stroke-width="1.5" />
+  <!-- Bold geometric '1' inside center pillar -->
+  <path d="M 60 60 L 64 56 L 64 82 M 59 82 L 69 82" fill="none" stroke="#F8FAFC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

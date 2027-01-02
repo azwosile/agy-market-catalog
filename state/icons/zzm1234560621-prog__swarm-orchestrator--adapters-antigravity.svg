@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="slice" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in -->
+  <rect x="24" y="24" width="208" height="208" rx="36" fill="url(#bg)"/>
+  <!-- Vertical slices inspired by Orchestrator panels -->
+  <g transform="translate(46, 54)">
+    <rect x="0"   y="10" width="26" height="128" rx="5" fill="url(#slice)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="34"  y="0"  width="26" height="148" rx="5" fill="url(#slice)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="68"  y="6"  width="26" height="136" rx="5" fill="url(#slice)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="102" y="0"  width="26" height="148" rx="5" fill="url(#slice)" stroke="#0F172A" stroke-width="3"/>
+    <rect x="136" y="10" width="26" height="128" rx="5" fill="url(#slice)" stroke="#0F172A" stroke-width="3"/>
+    <!-- Conductor wave tying slices together -->
+    <path d="M 13 74 C 35 40, 58 40, 81 74 C 104 108, 127 108, 149 74" fill="none" stroke="url(#accent)" stroke-width="11" stroke-linecap="round"/>
+    <!-- Slice nodes (atomic workers) -->
+    <circle cx="13"  cy="74" r="7" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="47"  cy="49" r="7" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="81"  cy="74" r="8" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="115" cy="99" r="7" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="149" cy="74" r="7" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <!-- Bottom ledger stripe -->
+    <line x1="2" y1="126" x2="160" y2="126" stroke="#1E40AF" stroke-width="3" opacity="0.45"/>
+  </g>
+</svg>

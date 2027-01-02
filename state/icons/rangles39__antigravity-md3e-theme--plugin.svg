@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <g transform="translate(128 128)">
+    <!-- 8-lobe M3 Expressive scalloped flower badge (~10% empty margin) -->
+    <path fill="#6750A4" d="
+      M 0 -98
+      C 16 -98, 24 -76, 38 -70
+      C 52 -64, 69 -77, 80 -66
+      C 91 -55, 78 -38, 84 -24
+      C 90 -10, 102 -12, 102 0
+      C 102 12, 90 10, 84 24
+      C 78 38, 91 55, 80 66
+      C 69 77, 52 64, 38 70
+      C 24 76, 16 98, 0 98
+      C -16 98, -24 76, -38 70
+      C -52 64, -69 77, -80 66
+      C -91 55, -78 38, -84 24
+      C -90 10, -102 12, -102 0
+      C -102 -12, -90 -10, -84 -24
+      C -78 -38, -91 -55, -80 -66
+      C -69 -77, -52 -64, -38 -70
+      C -24 -76, -16 -98, 0 -98 Z" />
+    <rect x="-46" y="-46" width="92" height="92" rx="30" fill="#EADDFF" transform="rotate(14)" />
+    <circle cx="14" cy="-14" r="14" fill="#EFB8C8" />
+    <circle cx="-12" cy="14" r="10" fill="#381E72" />
+  </g>
+</svg>
