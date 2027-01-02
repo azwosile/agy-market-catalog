@@ -1,0 +1,6 @@
+url: https://github.com/Jincheng233/agy-cot-translation
+pluginRoot: .
+category: agents-reasoning
+description:
+  zh: 展开 Antigravity 的「思考」面板时，逐段翻译正在生成的内容，可随时切回原文。支持 Bing、Google 和自定义 OpenAI 兼容接口，译文缓存在本地。
+  en: Translates visible text in Antigravity’s expanded Thinking panel as it streams in. Switch back to the original at any time, cache translations locally, and choose Bing, Google, or an OpenAI-compatible endpoint.
