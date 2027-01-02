@@ -1,0 +1,6 @@
+url: https://github.com/ToRomanticElysia/agy-nai
+pluginRoot: .
+category: creative-media
+description:
+  zh: Antigravity 原生 NovelAI 出图插件与 6 页签可视化工作台（NAI Studio），支持官方与 Aaalice 兼容接口、局部重绘蒙版、导演工具、氛围转移、角色 DNA、标签超市、PNG 元数据读图与混合多 Key 池防偷跑调度。
+  en: Native NovelAI Studio MCP workbench for Antigravity with a 6-tab UI (Generate, Inpaint & Director Tools, Gallery, Custom Presets & Tag Market, PNG Metadata Reader, Hybrid Key Pool), supporting official NovelAI and Aaalice-compatible APIs.
